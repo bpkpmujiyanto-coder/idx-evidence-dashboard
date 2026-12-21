@@ -5427,7 +5427,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,ADMG,168.0,174.0,165.0,172.0,172.0,401600,Yahoo Finance via yfinance
 2026-12-17,ADMG,169.0,175.0,164.0,164.0,164.0,490800,Yahoo Finance via yfinance
 2026-12-18,ADMG,166.0,177.0,164.0,168.0,168.0,254700,Yahoo Finance via yfinance
-2026-12-21,ADMG,168.0,178.0,162.0,,,437200,Yahoo Finance via yfinance
+2026-12-21,ADMG,168.0,178.0,161.0,,,437200,Yahoo Finance via yfinance
 2025-03-27,ADMR,900.0,910.0,890.0,900.0,834.8312377929688,13323700,Yahoo Finance via yfinance
 2025-04-08,ADMR,810.0,810.0,765.0,790.0,732.7962646484375,48162000,Yahoo Finance via yfinance
 2025-04-09,ADMR,790.0,815.0,770.0,790.0,732.7962646484375,32592200,Yahoo Finance via yfinance
@@ -22966,7 +22966,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,ARKO,1080.0,1125.0,1030.0,1090.0,1090.0,1612000,Yahoo Finance via yfinance
 2026-12-17,ARKO,1090.0,1110.0,1070.0,1090.0,1090.0,1028300,Yahoo Finance via yfinance
 2026-12-18,ARKO,1090.0,1160.0,1090.0,1155.0,1155.0,3542700,Yahoo Finance via yfinance
-2026-12-21,ARKO,1180.0,1330.0,1125.0,,,6424800,Yahoo Finance via yfinance
+2026-12-21,ARKO,1180.0,1325.0,1125.0,,,6424800,Yahoo Finance via yfinance
 2026-07-17,ARMY,50.0,50.0,50.0,50.0,50.0,0,Yahoo Finance via yfinance
 2025-03-27,ARNA,655.0,675.0,640.0,675.0,579.5220947265625,442600,Yahoo Finance via yfinance
 2025-04-08,ARNA,650.0,650.0,585.0,620.0,532.3017578125,1980300,Yahoo Finance via yfinance
@@ -43067,7 +43067,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,BBRM,83.0,83.0,79.0,80.0,80.0,1747000,Yahoo Finance via yfinance
 2026-12-17,BBRM,80.0,82.0,79.0,79.0,79.0,1487300,Yahoo Finance via yfinance
 2026-12-18,BBRM,79.0,81.0,78.0,80.0,80.0,652100,Yahoo Finance via yfinance
-2026-12-21,BBRM,79.0,82.0,76.0,,,1822500,Yahoo Finance via yfinance
+2026-12-21,BBRM,79.0,81.0,76.0,,,1822500,Yahoo Finance via yfinance
 2025-03-27,BBSI,3830.0,4010.0,3830.0,4010.0,4010.0,700,Yahoo Finance via yfinance
 2025-04-08,BBSI,3700.0,4010.0,3700.0,3900.0,3900.0,2500,Yahoo Finance via yfinance
 2025-04-09,BBSI,3890.0,4020.0,3720.0,4020.0,4020.0,9600,Yahoo Finance via yfinance
@@ -96677,7 +96677,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,CSIS,128.0,130.0,122.0,125.0,125.0,260300,Yahoo Finance via yfinance
 2026-12-17,CSIS,124.0,127.0,124.0,126.0,126.0,248100,Yahoo Finance via yfinance
 2026-12-18,CSIS,128.0,133.0,125.0,127.0,127.0,942600,Yahoo Finance via yfinance
-2026-12-21,CSIS,127.0,127.0,123.0,,,614100,Yahoo Finance via yfinance
+2026-12-21,CSIS,127.0,127.0,122.0,,,614100,Yahoo Finance via yfinance
 2025-03-27,CSMI,2550.0,2550.0,2500.0,2500.0,2500.0,21200,Yahoo Finance via yfinance
 2025-04-08,CSMI,2250.0,2490.0,2250.0,2490.0,2490.0,25800,Yahoo Finance via yfinance
 2025-04-09,CSMI,2250.0,2480.0,2250.0,2480.0,2480.0,30800,Yahoo Finance via yfinance
@@ -111666,7 +111666,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,DOSS,125.0,127.0,122.0,122.0,122.0,434900,Yahoo Finance via yfinance
 2026-12-17,DOSS,122.0,129.0,119.0,121.0,121.0,495400,Yahoo Finance via yfinance
 2026-12-18,DOSS,124.0,124.0,119.0,120.0,120.0,774800,Yahoo Finance via yfinance
-2026-12-21,DOSS,120.0,123.0,116.0,,,620400,Yahoo Finance via yfinance
+2026-12-21,DOSS,120.0,123.0,117.0,,,620400,Yahoo Finance via yfinance
 2025-03-27,DPNS,210.0,214.0,202.0,208.0,203.905517578125,138600,Yahoo Finance via yfinance
 2025-04-08,DPNS,200.0,200.0,187.0,188.0,184.29920959472656,440600,Yahoo Finance via yfinance
 2025-04-09,DPNS,188.0,191.0,188.0,191.0,187.2401580810547,159500,Yahoo Finance via yfinance
@@ -172737,7 +172737,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,INTD,218.0,222.0,214.0,220.0,220.0,12700,Yahoo Finance via yfinance
 2026-12-17,INTD,222.0,224.0,216.0,220.0,220.0,12200,Yahoo Finance via yfinance
 2026-12-18,INTD,220.0,222.0,212.0,218.0,218.0,168900,Yahoo Finance via yfinance
-2026-12-21,INTD,222.0,222.0,208.0,,,129400,Yahoo Finance via yfinance
+2026-12-21,INTD,222.0,222.0,206.0,,,129400,Yahoo Finance via yfinance
 2025-03-27,INTP,5150.0,5350.0,5150.0,5200.0,4490.6015625,4212000,Yahoo Finance via yfinance
 2025-04-08,INTP,4840.0,4840.0,4520.0,4540.0,3920.640625,3528200,Yahoo Finance via yfinance
 2025-04-09,INTP,4490.0,4930.0,4470.0,4860.0,4196.9853515625,6895800,Yahoo Finance via yfinance
@@ -236744,7 +236744,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,MLPT,282.0,292.0,280.0,290.0,290.0,906700,Yahoo Finance via yfinance
 2026-12-17,MLPT,290.0,290.0,284.0,286.0,286.0,548600,Yahoo Finance via yfinance
 2026-12-18,MLPT,286.0,310.0,286.0,298.0,298.0,1405200,Yahoo Finance via yfinance
-2026-12-21,MLPT,298.0,298.0,280.0,,,1588200,Yahoo Finance via yfinance
+2026-12-21,MLPT,298.0,298.0,278.0,,,1588200,Yahoo Finance via yfinance
 2025-03-27,MMIX,49.0,49.5,47.0,48.0,48.0,15088000,Yahoo Finance via yfinance
 2025-04-08,MMIX,46.0,46.0,41.0,42.0,42.0,29852600,Yahoo Finance via yfinance
 2025-04-09,MMIX,40.5,47.5,40.5,44.0,44.0,25701800,Yahoo Finance via yfinance
@@ -238831,7 +238831,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,MORA,990.0,990.0,990.0,990.0,990.0,0,Yahoo Finance via yfinance
 2026-12-17,MORA,1145.0,1145.0,925.0,925.0,925.0,1078100,Yahoo Finance via yfinance
 2026-12-18,MORA,865.0,900.0,865.0,865.0,865.0,2293300,Yahoo Finance via yfinance
-2026-12-21,MORA,820.0,850.0,805.0,,,1498800,Yahoo Finance via yfinance
+2026-12-21,MORA,820.0,845.0,805.0,,,1498800,Yahoo Finance via yfinance
 2025-03-27,MPIX,61.0,62.0,60.0,62.0,61.47457504272461,3077400,Yahoo Finance via yfinance
 2025-04-08,MPIX,59.0,59.0,55.0,56.0,55.525421142578125,18582100,Yahoo Finance via yfinance
 2025-04-09,MPIX,57.0,60.0,56.0,57.0,56.51694869995117,2354700,Yahoo Finance via yfinance
@@ -249762,7 +249762,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,NAIK,63.0,65.0,62.0,65.0,65.0,995700,Yahoo Finance via yfinance
 2026-12-17,NAIK,65.0,65.0,62.0,65.0,65.0,745900,Yahoo Finance via yfinance
 2026-12-18,NAIK,64.0,65.0,61.0,65.0,65.0,2015500,Yahoo Finance via yfinance
-2026-12-21,NAIK,65.0,65.0,61.0,,,2125800,Yahoo Finance via yfinance
+2026-12-21,NAIK,65.0,65.0,61.0,,,2126600,Yahoo Finance via yfinance
 2025-03-27,NANO,25.0,26.0,24.0,26.0,26.0,5920100,Yahoo Finance via yfinance
 2025-04-08,NANO,25.0,26.0,24.0,25.0,25.0,10043400,Yahoo Finance via yfinance
 2025-04-09,NANO,25.0,25.0,23.0,25.0,25.0,3786200,Yahoo Finance via yfinance
@@ -270686,7 +270686,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,PEVE,234.0,240.0,228.0,236.0,236.0,1278700,Yahoo Finance via yfinance
 2026-12-17,PEVE,238.0,242.0,220.0,238.0,238.0,292800,Yahoo Finance via yfinance
 2026-12-18,PEVE,238.0,260.0,230.0,260.0,260.0,138400,Yahoo Finance via yfinance
-2026-12-21,PEVE,258.0,268.0,244.0,,,133300,Yahoo Finance via yfinance
+2026-12-21,PEVE,258.0,260.0,244.0,,,133300,Yahoo Finance via yfinance
 2025-03-27,PGAS,1555.0,1570.0,1545.0,1555.0,1302.2064208984375,19119500,Yahoo Finance via yfinance
 2025-04-08,PGAS,1450.0,1480.0,1425.0,1445.0,1210.0888671875,63430400,Yahoo Finance via yfinance
 2025-04-09,PGAS,1445.0,1490.0,1440.0,1490.0,1247.7733154296875,43725000,Yahoo Finance via yfinance
@@ -298301,7 +298301,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,RCCC,62.0,64.0,60.0,61.0,61.0,911000,Yahoo Finance via yfinance
 2026-12-17,RCCC,61.0,64.0,59.0,63.0,63.0,2031200,Yahoo Finance via yfinance
 2026-12-18,RCCC,57.0,66.0,57.0,64.0,64.0,293700,Yahoo Finance via yfinance
-2026-12-21,RCCC,64.0,66.0,61.0,,,202200,Yahoo Finance via yfinance
+2026-12-21,RCCC,64.0,66.0,60.0,,,202200,Yahoo Finance via yfinance
 2025-03-27,RDTX,12100.0,12450.0,12000.0,12200.0,11418.7880859375,1000,Yahoo Finance via yfinance
 2025-04-08,RDTX,12200.0,12200.0,12200.0,12200.0,11418.7880859375,300,Yahoo Finance via yfinance
 2025-04-09,RDTX,11050.0,12050.0,11050.0,11675.0,10927.404296875,2300,Yahoo Finance via yfinance
@@ -310641,7 +310641,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,SCNP,153.0,156.0,153.0,154.0,154.0,26700,Yahoo Finance via yfinance
 2026-12-17,SCNP,153.0,155.0,149.0,150.0,150.0,118800,Yahoo Finance via yfinance
 2026-12-18,SCNP,151.0,165.0,148.0,155.0,155.0,97100,Yahoo Finance via yfinance
-2026-12-21,SCNP,159.0,159.0,152.0,,,87200,Yahoo Finance via yfinance
+2026-12-21,SCNP,159.0,159.0,149.0,,,87200,Yahoo Finance via yfinance
 2026-07-17,SCPI,29000.0,29000.0,29000.0,29000.0,29000.0,0,Yahoo Finance via yfinance
 2025-03-27,SDMU,25.0,25.0,25.0,25.0,25.0,6400,Yahoo Finance via yfinance
 2025-04-08,SDMU,25.0,25.0,24.0,25.0,25.0,136800,Yahoo Finance via yfinance
@@ -320664,7 +320664,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,SMDR,302.0,306.0,298.0,300.0,300.0,3019700,Yahoo Finance via yfinance
 2026-12-17,SMDR,300.0,302.0,296.0,298.0,298.0,4056800,Yahoo Finance via yfinance
 2026-12-18,SMDR,300.0,304.0,298.0,300.0,300.0,1749000,Yahoo Finance via yfinance
-2026-12-21,SMDR,302.0,312.0,300.0,,,3739400,Yahoo Finance via yfinance
+2026-12-21,SMDR,302.0,314.0,300.0,,,3739400,Yahoo Finance via yfinance
 2025-03-27,SMGA,53.0,54.0,52.0,53.0,53.0,16810600,Yahoo Finance via yfinance
 2025-04-08,SMGA,53.0,53.0,50.0,51.0,51.0,23520100,Yahoo Finance via yfinance
 2025-04-09,SMGA,50.0,54.0,50.0,51.0,51.0,36063000,Yahoo Finance via yfinance
@@ -344289,7 +344289,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TFCO,1020.0,1020.0,955.0,960.0,960.0,75200,Yahoo Finance via yfinance
 2026-12-17,TFCO,950.0,1170.0,900.0,1105.0,1105.0,279100,Yahoo Finance via yfinance
 2026-12-18,TFCO,1150.0,1150.0,1035.0,1070.0,1070.0,61700,Yahoo Finance via yfinance
-2026-12-21,TFCO,1070.0,1070.0,1010.0,,,9700,Yahoo Finance via yfinance
+2026-12-21,TFCO,1070.0,1070.0,1010.0,1020.0,1020.0,9700,Yahoo Finance via yfinance
 2025-03-27,TGKA,6075.0,6075.0,6050.0,6050.0,5436.2607421875,200,Yahoo Finance via yfinance
 2025-04-08,TGKA,5900.0,6550.0,5900.0,5925.0,5323.94140625,16400,Yahoo Finance via yfinance
 2025-04-09,TGKA,6000.0,6550.0,6000.0,6025.0,5413.79638671875,2900,Yahoo Finance via yfinance
@@ -344707,7 +344707,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TGKA,4680.0,4730.0,4650.0,4670.0,4670.0,400,Yahoo Finance via yfinance
 2026-12-17,TGKA,4670.0,4790.0,4670.0,4750.0,4750.0,7600,Yahoo Finance via yfinance
 2026-12-18,TGKA,4660.0,4760.0,4660.0,4760.0,4760.0,500,Yahoo Finance via yfinance
-2026-12-21,TGKA,4760.0,4760.0,4660.0,,,1300,Yahoo Finance via yfinance
+2026-12-21,TGKA,4760.0,4760.0,4660.0,4670.0,4670.0,1300,Yahoo Finance via yfinance
 2025-03-27,TGRA,31.0,33.0,31.0,33.0,33.0,234400,Yahoo Finance via yfinance
 2025-04-08,TGRA,33.0,33.0,32.0,32.0,32.0,168700,Yahoo Finance via yfinance
 2025-04-09,TGRA,31.0,31.0,31.0,31.0,31.0,519500,Yahoo Finance via yfinance
@@ -345129,6 +345129,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TGRA,27.0,27.0,27.0,27.0,27.0,0,Yahoo Finance via yfinance
 2026-12-17,TGRA,27.0,27.0,27.0,27.0,27.0,0,Yahoo Finance via yfinance
 2026-12-18,TGRA,27.0,27.0,27.0,27.0,27.0,0,Yahoo Finance via yfinance
+2026-12-21,TGRA,27.0,27.0,27.0,27.0,27.0,0,Yahoo Finance via yfinance
 2025-03-27,TGUK,55.0,57.0,54.0,56.0,56.0,3024200,Yahoo Finance via yfinance
 2025-04-08,TGUK,54.0,55.0,51.0,52.0,52.0,9645600,Yahoo Finance via yfinance
 2025-04-09,TGUK,51.0,55.0,51.0,53.0,53.0,6684300,Yahoo Finance via yfinance
@@ -345548,7 +345549,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TGUK,85.0,89.0,80.0,82.0,82.0,13421400,Yahoo Finance via yfinance
 2026-12-17,TGUK,80.0,93.0,80.0,85.0,85.0,59159000,Yahoo Finance via yfinance
 2026-12-18,TGUK,85.0,88.0,84.0,85.0,85.0,7182000,Yahoo Finance via yfinance
-2026-12-21,TGUK,85.0,88.0,82.0,,,4736800,Yahoo Finance via yfinance
+2026-12-21,TGUK,85.0,88.0,82.0,85.0,85.0,4736800,Yahoo Finance via yfinance
 2025-03-27,TIFA,750.0,750.0,750.0,750.0,720.5888061523438,100,Yahoo Finance via yfinance
 2025-04-08,TIFA,825.0,825.0,745.0,745.0,715.784912109375,600,Yahoo Finance via yfinance
 2025-04-09,TIFA,745.0,745.0,745.0,745.0,715.784912109375,0,Yahoo Finance via yfinance
@@ -345965,7 +345966,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TIFA,272.0,286.0,260.0,284.0,284.0,55600,Yahoo Finance via yfinance
 2026-12-17,TIFA,284.0,300.0,278.0,286.0,286.0,22700,Yahoo Finance via yfinance
 2026-12-18,TIFA,296.0,300.0,270.0,278.0,278.0,29200,Yahoo Finance via yfinance
-2026-12-21,TIFA,274.0,276.0,274.0,,,6900,Yahoo Finance via yfinance
+2026-12-21,TIFA,274.0,276.0,274.0,274.0,274.0,6900,Yahoo Finance via yfinance
 2025-03-27,TINS,965.0,970.0,935.0,960.0,883.1290893554688,10898200,Yahoo Finance via yfinance
 2025-04-08,TINS,850.0,875.0,825.0,840.0,772.7379150390625,24496000,Yahoo Finance via yfinance
 2025-04-09,TINS,835.0,925.0,835.0,915.0,841.7323608398438,44854100,Yahoo Finance via yfinance
@@ -346383,7 +346384,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TINS,2900.0,2980.0,2870.0,2920.0,2920.0,16364600,Yahoo Finance via yfinance
 2026-12-17,TINS,2940.0,2960.0,2880.0,2880.0,2880.0,14883600,Yahoo Finance via yfinance
 2026-12-18,TINS,2920.0,2940.0,2870.0,2890.0,2890.0,12255900,Yahoo Finance via yfinance
-2026-12-21,TINS,2910.0,2920.0,2850.0,,,13962500,Yahoo Finance via yfinance
+2026-12-21,TINS,2910.0,2920.0,2850.0,2870.0,2870.0,13962500,Yahoo Finance via yfinance
 2025-03-27,TIRA,1380.0,1725.0,1270.0,1725.0,1725.0,1033600,Yahoo Finance via yfinance
 2025-04-08,TIRA,1600.0,1635.0,1470.0,1595.0,1595.0,370900,Yahoo Finance via yfinance
 2025-04-09,TIRA,1595.0,1600.0,1485.0,1590.0,1590.0,99500,Yahoo Finance via yfinance
@@ -346801,7 +346802,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TIRA,224.0,230.0,212.0,212.0,212.0,56300,Yahoo Finance via yfinance
 2026-12-17,TIRA,220.0,234.0,200.0,208.0,208.0,110000,Yahoo Finance via yfinance
 2026-12-18,TIRA,208.0,210.0,199.0,210.0,210.0,136200,Yahoo Finance via yfinance
-2026-12-21,TIRA,210.0,218.0,200.0,,,37400,Yahoo Finance via yfinance
+2026-12-21,TIRA,210.0,218.0,200.0,214.0,214.0,37400,Yahoo Finance via yfinance
 2025-03-27,TIRT,44.0,44.0,44.0,44.0,44.0,0,Yahoo Finance via yfinance
 2025-04-08,TIRT,44.0,44.0,44.0,44.0,44.0,0,Yahoo Finance via yfinance
 2025-04-09,TIRT,44.0,44.0,44.0,44.0,44.0,0,Yahoo Finance via yfinance
@@ -347220,6 +347221,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TIRT,590.0,590.0,590.0,590.0,590.0,0,Yahoo Finance via yfinance
 2026-12-17,TIRT,590.0,590.0,590.0,590.0,590.0,0,Yahoo Finance via yfinance
 2026-12-18,TIRT,590.0,590.0,590.0,590.0,590.0,0,Yahoo Finance via yfinance
+2026-12-21,TIRT,590.0,590.0,590.0,590.0,590.0,0,Yahoo Finance via yfinance
 2025-03-27,TKIM,4760.0,4970.0,4760.0,4900.0,4850.8984375,801700,Yahoo Finance via yfinance
 2025-04-08,TKIM,4500.0,4630.0,4460.0,4580.0,4534.10498046875,1907800,Yahoo Finance via yfinance
 2025-04-09,TKIM,4550.0,4650.0,4450.0,4450.0,4405.40771484375,1048300,Yahoo Finance via yfinance
@@ -347637,7 +347639,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TKIM,4620.0,4700.0,4600.0,4630.0,4630.0,1297300,Yahoo Finance via yfinance
 2026-12-17,TKIM,4650.0,4820.0,4640.0,4710.0,4710.0,1274700,Yahoo Finance via yfinance
 2026-12-18,TKIM,4730.0,4780.0,4430.0,4430.0,4430.0,18270900,Yahoo Finance via yfinance
-2026-12-21,TKIM,4500.0,4700.0,4490.0,,,4932300,Yahoo Finance via yfinance
+2026-12-21,TKIM,4500.0,4700.0,4490.0,4610.0,4610.0,4932300,Yahoo Finance via yfinance
 2025-03-27,TLDN,520.0,520.0,505.0,505.0,442.7794189453125,253600,Yahoo Finance via yfinance
 2025-04-08,TLDN,505.0,505.0,496.0,505.0,442.7794189453125,196400,Yahoo Finance via yfinance
 2025-04-09,TLDN,505.0,515.0,498.0,505.0,442.7794189453125,219700,Yahoo Finance via yfinance
@@ -348054,7 +348056,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TLDN,496.0,505.0,494.0,496.0,496.0,444400,Yahoo Finance via yfinance
 2026-12-17,TLDN,496.0,505.0,496.0,505.0,505.0,210300,Yahoo Finance via yfinance
 2026-12-18,TLDN,500.0,505.0,500.0,505.0,505.0,190700,Yahoo Finance via yfinance
-2026-12-21,TLDN,505.0,505.0,498.0,,,195300,Yahoo Finance via yfinance
+2026-12-21,TLDN,505.0,505.0,498.0,505.0,505.0,195300,Yahoo Finance via yfinance
 2025-03-27,TLKM,2430.0,2430.0,2390.0,2410.0,2065.60693359375,120411200,Yahoo Finance via yfinance
 2025-04-08,TLKM,2050.0,2300.0,2050.0,2290.0,1962.755126953125,409973200,Yahoo Finance via yfinance
 2025-04-09,TLKM,2440.0,2440.0,2300.0,2320.0,1988.468017578125,120363300,Yahoo Finance via yfinance
@@ -348472,7 +348474,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TLKM,2150.0,2160.0,2110.0,2140.0,2140.0,115749000,Yahoo Finance via yfinance
 2026-12-17,TLKM,2120.0,2130.0,2070.0,2110.0,2110.0,141514000,Yahoo Finance via yfinance
 2026-12-18,TLKM,2120.0,2200.0,2110.0,2200.0,2200.0,181861800,Yahoo Finance via yfinance
-2026-12-21,TLKM,2190.0,2200.0,2160.0,,,90875300,Yahoo Finance via yfinance
+2026-12-21,TLKM,2190.0,2200.0,2160.0,2170.0,2170.0,90875300,Yahoo Finance via yfinance
 2025-03-27,TMAS,131.0,133.0,126.0,127.0,118.89574432373048,4789500,Yahoo Finance via yfinance
 2025-04-08,TMAS,126.0,127.0,121.0,124.0,116.0871810913086,3475300,Yahoo Finance via yfinance
 2025-04-09,TMAS,123.0,131.0,123.0,125.0,117.02336883544922,3679000,Yahoo Finance via yfinance
@@ -348889,7 +348891,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TMAS,110.0,111.0,109.0,110.0,110.0,4068100,Yahoo Finance via yfinance
 2026-12-17,TMAS,110.0,111.0,109.0,111.0,111.0,346000,Yahoo Finance via yfinance
 2026-12-18,TMAS,111.0,111.0,110.0,111.0,111.0,545100,Yahoo Finance via yfinance
-2026-12-21,TMAS,111.0,111.0,109.0,,,520000,Yahoo Finance via yfinance
+2026-12-21,TMAS,111.0,111.0,109.0,111.0,111.0,520000,Yahoo Finance via yfinance
 2025-03-27,TMPO,111.0,113.0,109.0,113.0,113.0,1264700,Yahoo Finance via yfinance
 2025-04-08,TMPO,110.0,111.0,100.0,107.0,107.0,541800,Yahoo Finance via yfinance
 2025-04-09,TMPO,109.0,110.0,106.0,109.0,109.0,241400,Yahoo Finance via yfinance
@@ -349307,7 +349309,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TMPO,230.0,238.0,216.0,220.0,220.0,18044400,Yahoo Finance via yfinance
 2026-12-17,TMPO,220.0,222.0,206.0,206.0,206.0,19054400,Yahoo Finance via yfinance
 2026-12-18,TMPO,206.0,214.0,199.0,204.0,204.0,14341800,Yahoo Finance via yfinance
-2026-12-21,TMPO,208.0,226.0,195.0,,,45049700,Yahoo Finance via yfinance
+2026-12-21,TMPO,208.0,226.0,195.0,197.0,197.0,45049700,Yahoo Finance via yfinance
 2025-03-27,TNCA,127.0,129.0,122.0,126.0,126.0,233100,Yahoo Finance via yfinance
 2025-04-08,TNCA,119.0,124.0,109.0,112.0,112.0,723800,Yahoo Finance via yfinance
 2025-04-09,TNCA,112.0,115.0,110.0,113.0,113.0,318700,Yahoo Finance via yfinance
@@ -349724,7 +349726,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TNCA,137.0,148.0,137.0,140.0,140.0,206900,Yahoo Finance via yfinance
 2026-12-17,TNCA,141.0,141.0,136.0,137.0,137.0,145000,Yahoo Finance via yfinance
 2026-12-18,TNCA,137.0,143.0,136.0,141.0,141.0,75000,Yahoo Finance via yfinance
-2026-12-21,TNCA,141.0,141.0,137.0,,,200500,Yahoo Finance via yfinance
+2026-12-21,TNCA,141.0,141.0,137.0,137.0,137.0,200500,Yahoo Finance via yfinance
 2025-03-27,TOBA,310.0,318.0,310.0,312.0,302.34539794921875,5271400,Yahoo Finance via yfinance
 2025-04-08,TOBA,270.0,290.0,270.0,280.0,271.3356018066406,14558800,Yahoo Finance via yfinance
 2025-04-09,TOBA,274.0,286.0,274.0,278.0,269.3974914550781,6208100,Yahoo Finance via yfinance
@@ -350141,7 +350143,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TOBA,340.0,348.0,330.0,332.0,332.0,8969000,Yahoo Finance via yfinance
 2026-12-17,TOBA,336.0,344.0,310.0,332.0,332.0,11184000,Yahoo Finance via yfinance
 2026-12-18,TOBA,332.0,350.0,332.0,336.0,336.0,10761800,Yahoo Finance via yfinance
-2026-12-21,TOBA,336.0,346.0,330.0,,,5457100,Yahoo Finance via yfinance
+2026-12-21,TOBA,336.0,346.0,330.0,338.0,338.0,5457100,Yahoo Finance via yfinance
 2025-03-27,TOOL,50.0,51.0,50.0,51.0,50.78580093383789,1050100,Yahoo Finance via yfinance
 2025-04-08,TOOL,51.0,51.0,50.0,51.0,50.78580093383789,1911000,Yahoo Finance via yfinance
 2025-04-09,TOOL,51.0,52.0,50.0,50.0,49.790000915527344,900600,Yahoo Finance via yfinance
@@ -350558,7 +350560,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TOOL,39.0,40.0,37.0,38.0,38.0,5987700,Yahoo Finance via yfinance
 2026-12-17,TOOL,37.0,41.0,36.0,40.0,40.0,28770900,Yahoo Finance via yfinance
 2026-12-18,TOOL,40.0,43.0,38.0,39.0,39.0,24573200,Yahoo Finance via yfinance
-2026-12-21,TOOL,39.0,39.0,37.0,,,63990100,Yahoo Finance via yfinance
+2026-12-21,TOOL,39.0,39.0,37.0,38.0,38.0,63990100,Yahoo Finance via yfinance
 2025-03-27,TOPS,1.0,1.0,1.0,1.0,1.0,0,Yahoo Finance via yfinance
 2025-04-08,TOPS,1.0,1.0,1.0,1.0,1.0,0,Yahoo Finance via yfinance
 2025-04-09,TOPS,1.0,1.0,1.0,1.0,1.0,0,Yahoo Finance via yfinance
@@ -350980,6 +350982,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TOPS,1.0,1.0,1.0,1.0,1.0,0,Yahoo Finance via yfinance
 2026-12-17,TOPS,1.0,1.0,1.0,1.0,1.0,0,Yahoo Finance via yfinance
 2026-12-18,TOPS,1.0,1.0,1.0,1.0,1.0,0,Yahoo Finance via yfinance
+2026-12-21,TOPS,1.0,1.0,1.0,1.0,1.0,0,Yahoo Finance via yfinance
 2025-03-27,TOSK,50.0,50.0,50.0,50.0,49.540000915527344,41300,Yahoo Finance via yfinance
 2025-04-08,TOSK,50.0,50.0,50.0,50.0,49.540000915527344,29700,Yahoo Finance via yfinance
 2025-04-09,TOSK,50.0,50.0,50.0,50.0,49.540000915527344,77800,Yahoo Finance via yfinance
@@ -351396,7 +351399,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TOSK,71.0,71.0,69.0,70.0,70.0,5233200,Yahoo Finance via yfinance
 2026-12-17,TOSK,70.0,72.0,70.0,72.0,72.0,5886900,Yahoo Finance via yfinance
 2026-12-18,TOSK,71.0,74.0,69.0,71.0,71.0,8913700,Yahoo Finance via yfinance
-2026-12-21,TOSK,72.0,74.0,69.0,,,8065800,Yahoo Finance via yfinance
+2026-12-21,TOSK,72.0,74.0,69.0,72.0,72.0,8065800,Yahoo Finance via yfinance
 2025-03-27,TOTL,580.0,585.0,560.0,570.0,467.9979248046875,1740200,Yahoo Finance via yfinance
 2025-04-08,TOTL,515.0,545.0,500.0,535.0,439.2611999511719,4044600,Yahoo Finance via yfinance
 2025-04-09,TOTL,530.0,550.0,520.0,530.0,435.1559143066406,2865900,Yahoo Finance via yfinance
@@ -351814,7 +351817,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TOTL,1130.0,1135.0,1100.0,1100.0,1100.0,1135600,Yahoo Finance via yfinance
 2026-12-17,TOTL,1100.0,1105.0,1080.0,1085.0,1085.0,1892600,Yahoo Finance via yfinance
 2026-12-18,TOTL,1085.0,1100.0,1085.0,1100.0,1100.0,753400,Yahoo Finance via yfinance
-2026-12-21,TOTL,1095.0,1120.0,1095.0,,,574900,Yahoo Finance via yfinance
+2026-12-21,TOTL,1095.0,1120.0,1095.0,1100.0,1100.0,574900,Yahoo Finance via yfinance
 2025-03-27,TOTO,210.0,214.0,208.0,214.0,185.08702087402344,404500,Yahoo Finance via yfinance
 2025-04-08,TOTO,200.0,210.0,199.0,206.0,178.16787719726562,1056800,Yahoo Finance via yfinance
 2025-04-09,TOTO,208.0,208.0,200.0,206.0,178.16787719726562,450200,Yahoo Finance via yfinance
@@ -352232,7 +352235,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TOTO,232.0,232.0,230.0,232.0,232.0,169700,Yahoo Finance via yfinance
 2026-12-17,TOTO,230.0,232.0,228.0,232.0,232.0,596300,Yahoo Finance via yfinance
 2026-12-18,TOTO,230.0,232.0,228.0,232.0,232.0,405300,Yahoo Finance via yfinance
-2026-12-21,TOTO,232.0,232.0,226.0,,,661600,Yahoo Finance via yfinance
+2026-12-21,TOTO,232.0,232.0,226.0,230.0,230.0,661600,Yahoo Finance via yfinance
 2025-03-27,TOWR,520.0,530.0,505.0,505.0,481.3714599609375,23405500,Yahoo Finance via yfinance
 2025-04-08,TOWR,476.0,476.0,442.0,460.0,438.4769592285156,45418600,Yahoo Finance via yfinance
 2025-04-09,TOWR,458.0,478.0,456.0,468.0,446.1026611328125,21717500,Yahoo Finance via yfinance
@@ -352649,7 +352652,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TOWR,350.0,356.0,344.0,344.0,344.0,21771600,Yahoo Finance via yfinance
 2026-12-17,TOWR,340.0,342.0,336.0,340.0,340.0,11269400,Yahoo Finance via yfinance
 2026-12-18,TOWR,340.0,348.0,338.0,348.0,348.0,20867200,Yahoo Finance via yfinance
-2026-12-21,TOWR,348.0,356.0,346.0,,,25625400,Yahoo Finance via yfinance
+2026-12-21,TOWR,348.0,356.0,346.0,354.0,354.0,25625400,Yahoo Finance via yfinance
 2025-03-27,TOYS,8.0,8.0,8.0,8.0,8.0,0,Yahoo Finance via yfinance
 2025-04-08,TOYS,8.0,8.0,8.0,8.0,8.0,0,Yahoo Finance via yfinance
 2025-04-09,TOYS,8.0,8.0,8.0,8.0,8.0,0,Yahoo Finance via yfinance
@@ -353464,7 +353467,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TPIA,1130.0,1190.0,1120.0,1170.0,1170.0,66449800,Yahoo Finance via yfinance
 2026-12-17,TPIA,1175.0,1215.0,1165.0,1200.0,1200.0,72973700,Yahoo Finance via yfinance
 2026-12-18,TPIA,1215.0,1255.0,1210.0,1255.0,1255.0,74674400,Yahoo Finance via yfinance
-2026-12-21,TPIA,1260.0,1280.0,1230.0,,,51705700,Yahoo Finance via yfinance
+2026-12-21,TPIA,1260.0,1280.0,1230.0,1260.0,1260.0,51705700,Yahoo Finance via yfinance
 2025-03-27,TPMA,585.0,595.0,575.0,585.0,518.6170043945312,1917000,Yahoo Finance via yfinance
 2025-04-08,TPMA,505.0,565.0,505.0,555.0,492.0212707519531,8438600,Yahoo Finance via yfinance
 2025-04-09,TPMA,560.0,570.0,550.0,560.0,496.4538879394531,2152100,Yahoo Finance via yfinance
@@ -353881,7 +353884,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TPMA,280.0,288.0,278.0,280.0,280.0,1216200,Yahoo Finance via yfinance
 2026-12-17,TPMA,280.0,292.0,280.0,284.0,284.0,579600,Yahoo Finance via yfinance
 2026-12-18,TPMA,286.0,290.0,284.0,284.0,284.0,691600,Yahoo Finance via yfinance
-2026-12-21,TPMA,286.0,292.0,280.0,,,805900,Yahoo Finance via yfinance
+2026-12-21,TPMA,286.0,292.0,280.0,286.0,286.0,805900,Yahoo Finance via yfinance
 2026-07-17,TRAM,50.0,50.0,50.0,50.0,50.0,0,Yahoo Finance via yfinance
 2025-03-27,TRGU,180.0,195.0,180.0,180.0,180.0,44600,Yahoo Finance via yfinance
 2025-04-08,TRGU,180.0,180.0,172.0,172.0,172.0,98000,Yahoo Finance via yfinance
@@ -354299,7 +354302,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TRGU,115.0,115.0,107.0,107.0,107.0,999100,Yahoo Finance via yfinance
 2026-12-17,TRGU,101.0,139.0,101.0,119.0,119.0,6974500,Yahoo Finance via yfinance
 2026-12-18,TRGU,119.0,126.0,119.0,121.0,121.0,781600,Yahoo Finance via yfinance
-2026-12-21,TRGU,121.0,123.0,115.0,,,475900,Yahoo Finance via yfinance
+2026-12-21,TRGU,121.0,123.0,115.0,119.0,119.0,475900,Yahoo Finance via yfinance
 2026-07-17,TRIL,50.0,50.0,50.0,50.0,50.0,0,Yahoo Finance via yfinance
 2025-03-27,TRIM,350.0,380.0,350.0,380.0,379.3666687011719,692400,Yahoo Finance via yfinance
 2025-04-08,TRIM,360.0,360.0,330.0,344.0,343.4266662597656,289200,Yahoo Finance via yfinance
@@ -354718,7 +354721,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TRIM,650.0,670.0,615.0,670.0,670.0,1281000,Yahoo Finance via yfinance
 2026-12-17,TRIM,655.0,655.0,625.0,625.0,625.0,656600,Yahoo Finance via yfinance
 2026-12-18,TRIM,590.0,610.0,585.0,585.0,585.0,223800,Yahoo Finance via yfinance
-2026-12-21,TRIM,585.0,590.0,580.0,,,10100,Yahoo Finance via yfinance
+2026-12-21,TRIM,585.0,590.0,580.0,580.0,580.0,10100,Yahoo Finance via yfinance
 2025-03-27,TRIN,79.0,80.0,76.0,78.0,78.0,90200,Yahoo Finance via yfinance
 2025-04-08,TRIN,76.0,78.0,74.0,78.0,78.0,292900,Yahoo Finance via yfinance
 2025-04-09,TRIN,78.0,78.0,74.0,77.0,77.0,56600,Yahoo Finance via yfinance
@@ -355135,7 +355138,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TRIN,150.0,152.0,138.0,138.0,138.0,26638200,Yahoo Finance via yfinance
 2026-12-17,TRIN,140.0,141.0,131.0,134.0,134.0,10482100,Yahoo Finance via yfinance
 2026-12-18,TRIN,134.0,142.0,131.0,133.0,133.0,19936900,Yahoo Finance via yfinance
-2026-12-21,TRIN,138.0,139.0,127.0,,,16229800,Yahoo Finance via yfinance
+2026-12-21,TRIN,138.0,139.0,127.0,131.0,131.0,16229800,Yahoo Finance via yfinance
 2026-07-17,TRIO,426.0,426.0,426.0,426.0,426.0,0,Yahoo Finance via yfinance
 2025-03-27,TRIS,154.0,160.0,153.0,160.0,145.12408447265625,52700,Yahoo Finance via yfinance
 2025-04-08,TRIS,157.0,159.0,156.0,156.0,141.4959716796875,39500,Yahoo Finance via yfinance
@@ -355553,7 +355556,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TRIS,140.0,146.0,138.0,143.0,143.0,275100,Yahoo Finance via yfinance
 2026-12-17,TRIS,143.0,143.0,139.0,142.0,142.0,31600,Yahoo Finance via yfinance
 2026-12-18,TRIS,142.0,148.0,142.0,144.0,144.0,1035100,Yahoo Finance via yfinance
-2026-12-21,TRIS,147.0,152.0,141.0,,,2380000,Yahoo Finance via yfinance
+2026-12-21,TRIS,147.0,152.0,141.0,149.0,149.0,2380000,Yahoo Finance via yfinance
 2025-03-27,TRJA,142.0,148.0,142.0,146.0,146.0,227700,Yahoo Finance via yfinance
 2025-04-08,TRJA,135.0,135.0,125.0,125.0,125.0,839300,Yahoo Finance via yfinance
 2025-04-09,TRJA,124.0,129.0,123.0,129.0,129.0,390100,Yahoo Finance via yfinance
@@ -355970,7 +355973,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TRJA,98.0,98.0,96.0,97.0,97.0,127300,Yahoo Finance via yfinance
 2026-12-17,TRJA,98.0,104.0,96.0,102.0,102.0,291400,Yahoo Finance via yfinance
 2026-12-18,TRJA,103.0,103.0,99.0,99.0,99.0,138000,Yahoo Finance via yfinance
-2026-12-21,TRJA,100.0,100.0,97.0,,,257700,Yahoo Finance via yfinance
+2026-12-21,TRJA,100.0,100.0,97.0,97.0,97.0,257700,Yahoo Finance via yfinance
 2025-03-27,TRON,108.0,110.0,103.0,107.0,107.0,544200,Yahoo Finance via yfinance
 2025-04-08,TRON,100.0,100.0,94.0,95.0,95.0,772800,Yahoo Finance via yfinance
 2025-04-09,TRON,94.0,105.0,94.0,95.0,95.0,223600,Yahoo Finance via yfinance
@@ -356387,7 +356390,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TRON,71.0,73.0,69.0,69.0,69.0,3525400,Yahoo Finance via yfinance
 2026-12-17,TRON,69.0,74.0,69.0,71.0,71.0,12225000,Yahoo Finance via yfinance
 2026-12-18,TRON,71.0,78.0,71.0,72.0,72.0,24604900,Yahoo Finance via yfinance
-2026-12-21,TRON,71.0,74.0,69.0,,,11198700,Yahoo Finance via yfinance
+2026-12-21,TRON,71.0,74.0,69.0,69.0,69.0,11198700,Yahoo Finance via yfinance
 2025-03-27,TRST,470.0,505.0,470.0,505.0,494.7421569824219,60100,Yahoo Finance via yfinance
 2025-04-08,TRST,500.0,500.0,500.0,500.0,489.84375,700,Yahoo Finance via yfinance
 2025-04-09,TRST,500.0,500.0,500.0,500.0,489.84375,20100,Yahoo Finance via yfinance
@@ -356805,7 +356808,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TRST,486.0,486.0,486.0,486.0,486.0,12700,Yahoo Finance via yfinance
 2026-12-17,TRST,496.0,496.0,496.0,496.0,496.0,600,Yahoo Finance via yfinance
 2026-12-18,TRST,486.0,505.0,480.0,505.0,505.0,102900,Yahoo Finance via yfinance
-2026-12-21,TRST,505.0,505.0,494.0,,,5900,Yahoo Finance via yfinance
+2026-12-21,TRST,505.0,505.0,494.0,498.0,498.0,5900,Yahoo Finance via yfinance
 2025-03-27,TRUE,14.0,14.0,14.0,14.0,14.0,118400,Yahoo Finance via yfinance
 2025-04-08,TRUE,13.0,13.0,13.0,13.0,13.0,305600,Yahoo Finance via yfinance
 2025-04-09,TRUE,12.0,13.0,12.0,13.0,13.0,114300,Yahoo Finance via yfinance
@@ -357224,7 +357227,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TRUE,28.0,29.0,27.0,27.0,27.0,71139700,Yahoo Finance via yfinance
 2026-12-17,TRUE,28.0,28.0,26.0,26.0,26.0,29705700,Yahoo Finance via yfinance
 2026-12-18,TRUE,25.0,28.0,25.0,26.0,26.0,32231400,Yahoo Finance via yfinance
-2026-12-21,TRUE,26.0,27.0,25.0,,,41229800,Yahoo Finance via yfinance
+2026-12-21,TRUE,26.0,27.0,25.0,25.0,25.0,41229800,Yahoo Finance via yfinance
 2025-03-27,TRUK,108.0,111.0,107.0,108.0,108.0,49800,Yahoo Finance via yfinance
 2025-04-08,TRUK,105.0,105.0,92.0,98.0,98.0,121400,Yahoo Finance via yfinance
 2025-04-09,TRUK,95.0,101.0,94.0,99.0,99.0,120500,Yahoo Finance via yfinance
@@ -357641,7 +357644,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TRUK,3970.0,4560.0,3950.0,3950.0,3950.0,1035100,Yahoo Finance via yfinance
 2026-12-17,TRUK,3680.0,4280.0,3680.0,3810.0,3810.0,1358100,Yahoo Finance via yfinance
 2026-12-18,TRUK,3820.0,4500.0,3580.0,4010.0,4010.0,933900,Yahoo Finance via yfinance
-2026-12-21,TRUK,4010.0,4360.0,3890.0,,,737500,Yahoo Finance via yfinance
+2026-12-21,TRUK,4010.0,4360.0,3890.0,4140.0,4140.0,737500,Yahoo Finance via yfinance
 2025-03-27,TRUS,645.0,650.0,545.0,560.0,487.4965515136719,2354700,Yahoo Finance via yfinance
 2025-04-08,TRUS,490.0,610.0,476.0,555.0,483.1439514160156,559900,Yahoo Finance via yfinance
 2025-04-09,TRUS,590.0,590.0,480.0,515.0,448.32275390625,533500,Yahoo Finance via yfinance
@@ -358059,7 +358062,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TRUS,374.0,374.0,350.0,352.0,352.0,16600,Yahoo Finance via yfinance
 2026-12-17,TRUS,366.0,374.0,348.0,370.0,370.0,12400,Yahoo Finance via yfinance
 2026-12-18,TRUS,368.0,376.0,360.0,366.0,366.0,2100,Yahoo Finance via yfinance
-2026-12-21,TRUS,364.0,364.0,354.0,,,1600,Yahoo Finance via yfinance
+2026-12-21,TRUS,364.0,364.0,354.0,356.0,356.0,1600,Yahoo Finance via yfinance
 2025-03-27,TSPC,2450.0,2480.0,2410.0,2460.0,2287.236572265625,1217000,Yahoo Finance via yfinance
 2025-04-08,TSPC,2310.0,2340.0,2250.0,2290.0,2129.17529296875,5149600,Yahoo Finance via yfinance
 2025-04-09,TSPC,2290.0,2300.0,2240.0,2280.0,2119.8779296875,5412200,Yahoo Finance via yfinance
@@ -358477,7 +358480,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TSPC,2250.0,2260.0,2210.0,2220.0,2220.0,578300,Yahoo Finance via yfinance
 2026-12-17,TSPC,2220.0,2250.0,2210.0,2240.0,2240.0,573100,Yahoo Finance via yfinance
 2026-12-18,TSPC,2240.0,2260.0,2230.0,2240.0,2240.0,338700,Yahoo Finance via yfinance
-2026-12-21,TSPC,2240.0,2250.0,2190.0,,,1013600,Yahoo Finance via yfinance
+2026-12-21,TSPC,2240.0,2250.0,2190.0,2240.0,2240.0,1013600,Yahoo Finance via yfinance
 2025-03-27,TUGU,960.0,985.0,955.0,970.0,825.3193969726562,701300,Yahoo Finance via yfinance
 2025-04-08,TUGU,900.0,920.0,870.0,895.0,761.5060424804688,3774400,Yahoo Finance via yfinance
 2025-04-09,TUGU,895.0,920.0,860.0,885.0,752.99755859375,4002300,Yahoo Finance via yfinance
@@ -358894,7 +358897,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TUGU,1185.0,1190.0,1180.0,1185.0,1185.0,236600,Yahoo Finance via yfinance
 2026-12-17,TUGU,1185.0,1200.0,1180.0,1200.0,1200.0,2590500,Yahoo Finance via yfinance
 2026-12-18,TUGU,1200.0,1205.0,1190.0,1205.0,1205.0,283400,Yahoo Finance via yfinance
-2026-12-21,TUGU,1205.0,1210.0,1185.0,,,930900,Yahoo Finance via yfinance
+2026-12-21,TUGU,1205.0,1210.0,1185.0,1200.0,1200.0,930900,Yahoo Finance via yfinance
 2025-03-27,TYRE,130.0,134.0,129.0,132.0,132.0,65600,Yahoo Finance via yfinance
 2025-04-08,TYRE,130.0,130.0,128.0,130.0,130.0,1038600,Yahoo Finance via yfinance
 2025-04-09,TYRE,128.0,132.0,128.0,130.0,130.0,193600,Yahoo Finance via yfinance
@@ -359311,7 +359314,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,TYRE,87.0,87.0,83.0,85.0,85.0,912600,Yahoo Finance via yfinance
 2026-12-17,TYRE,86.0,86.0,83.0,84.0,84.0,960400,Yahoo Finance via yfinance
 2026-12-18,TYRE,84.0,85.0,82.0,84.0,84.0,483400,Yahoo Finance via yfinance
-2026-12-21,TYRE,82.0,91.0,80.0,,,7262900,Yahoo Finance via yfinance
+2026-12-21,TYRE,82.0,91.0,80.0,81.0,81.0,7262900,Yahoo Finance via yfinance
 2025-03-27,UANG,320.0,346.0,312.0,322.0,322.0,166800,Yahoo Finance via yfinance
 2025-04-08,UANG,330.0,344.0,304.0,304.0,304.0,89900,Yahoo Finance via yfinance
 2025-04-09,UANG,304.0,314.0,300.0,300.0,300.0,26600,Yahoo Finance via yfinance
@@ -359728,7 +359731,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,UANG,1905.0,1930.0,1800.0,1915.0,1915.0,29000,Yahoo Finance via yfinance
 2026-12-17,UANG,1965.0,1965.0,1785.0,1845.0,1845.0,30500,Yahoo Finance via yfinance
 2026-12-18,UANG,1865.0,2130.0,1850.0,1850.0,1850.0,220900,Yahoo Finance via yfinance
-2026-12-21,UANG,1890.0,1930.0,1860.0,,,45800,Yahoo Finance via yfinance
+2026-12-21,UANG,1890.0,1930.0,1860.0,1910.0,1910.0,45800,Yahoo Finance via yfinance
 2025-03-27,UCID,645.0,655.0,615.0,630.0,600.077392578125,18164600,Yahoo Finance via yfinance
 2025-04-08,UCID,595.0,595.0,555.0,565.0,538.1646118164062,2683400,Yahoo Finance via yfinance
 2025-04-09,UCID,565.0,580.0,550.0,555.0,528.6395874023438,4459000,Yahoo Finance via yfinance
@@ -360145,7 +360148,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,UCID,358.0,370.0,358.0,362.0,362.0,119400,Yahoo Finance via yfinance
 2026-12-17,UCID,372.0,372.0,364.0,364.0,364.0,28000,Yahoo Finance via yfinance
 2026-12-18,UCID,372.0,372.0,364.0,364.0,364.0,14800,Yahoo Finance via yfinance
-2026-12-21,UCID,364.0,372.0,362.0,,,51500,Yahoo Finance via yfinance
+2026-12-21,UCID,364.0,372.0,362.0,364.0,364.0,51500,Yahoo Finance via yfinance
 2025-03-27,UDNG,113.0,113.0,113.0,113.0,113.0,0,Yahoo Finance via yfinance
 2025-04-08,UDNG,113.0,113.0,113.0,113.0,113.0,0,Yahoo Finance via yfinance
 2025-04-09,UDNG,124.0,124.0,124.0,124.0,124.0,5050900,Yahoo Finance via yfinance
@@ -360562,7 +360565,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,UDNG,171.0,180.0,162.0,162.0,162.0,2589300,Yahoo Finance via yfinance
 2026-12-17,UDNG,162.0,165.0,150.0,161.0,161.0,1204000,Yahoo Finance via yfinance
 2026-12-18,UDNG,161.0,165.0,152.0,159.0,159.0,533700,Yahoo Finance via yfinance
-2026-12-21,UDNG,160.0,168.0,159.0,,,1460900,Yahoo Finance via yfinance
+2026-12-21,UDNG,160.0,168.0,159.0,166.0,166.0,1460900,Yahoo Finance via yfinance
 2025-03-27,UFOE,190.0,193.0,190.0,192.0,192.0,6800,Yahoo Finance via yfinance
 2025-04-08,UFOE,191.0,191.0,183.0,183.0,183.0,96800,Yahoo Finance via yfinance
 2025-04-09,UFOE,183.0,183.0,180.0,180.0,180.0,148800,Yahoo Finance via yfinance
@@ -360979,7 +360982,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,UFOE,115.0,115.0,111.0,115.0,115.0,19500,Yahoo Finance via yfinance
 2026-12-17,UFOE,115.0,115.0,113.0,113.0,113.0,6600,Yahoo Finance via yfinance
 2026-12-18,UFOE,112.0,115.0,111.0,114.0,114.0,67500,Yahoo Finance via yfinance
-2026-12-21,UFOE,113.0,113.0,113.0,,,46100,Yahoo Finance via yfinance
+2026-12-21,UFOE,113.0,113.0,113.0,113.0,113.0,46100,Yahoo Finance via yfinance
 2025-03-27,ULTJ,1440.0,1540.0,1430.0,1480.0,1432.258056640625,3044100,Yahoo Finance via yfinance
 2025-04-08,ULTJ,1415.0,1415.0,1345.0,1400.0,1354.8387451171875,2770800,Yahoo Finance via yfinance
 2025-04-09,ULTJ,1400.0,1425.0,1310.0,1315.0,1272.5806884765625,2275200,Yahoo Finance via yfinance
@@ -361397,7 +361400,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,ULTJ,1980.0,2000.0,1965.0,1985.0,1985.0,9911300,Yahoo Finance via yfinance
 2026-12-17,ULTJ,1985.0,1985.0,1960.0,1960.0,1960.0,3102500,Yahoo Finance via yfinance
 2026-12-18,ULTJ,1960.0,2000.0,1960.0,2000.0,2000.0,1656600,Yahoo Finance via yfinance
-2026-12-21,ULTJ,1990.0,1990.0,1965.0,,,1071600,Yahoo Finance via yfinance
+2026-12-21,ULTJ,1990.0,1990.0,1965.0,1975.0,1975.0,1071600,Yahoo Finance via yfinance
 2025-03-27,UNIC,7025.0,7450.0,7025.0,7150.0,6023.09130859375,2500,Yahoo Finance via yfinance
 2025-04-08,UNIC,7075.0,7075.0,6525.0,7000.0,5896.732421875,2300,Yahoo Finance via yfinance
 2025-04-09,UNIC,7100.0,7100.0,7000.0,7000.0,5896.732421875,800,Yahoo Finance via yfinance
@@ -361815,7 +361818,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,UNIC,13900.0,13950.0,13900.0,13900.0,13900.0,600,Yahoo Finance via yfinance
 2026-12-17,UNIC,13975.0,13975.0,13950.0,13950.0,13950.0,2700,Yahoo Finance via yfinance
 2026-12-18,UNIC,13950.0,14000.0,13950.0,13950.0,13950.0,8200,Yahoo Finance via yfinance
-2026-12-21,UNIC,14200.0,14200.0,13950.0,,,6000,Yahoo Finance via yfinance
+2026-12-21,UNIC,14200.0,14200.0,13950.0,13975.0,13975.0,6000,Yahoo Finance via yfinance
 2025-03-27,UNIQ,540.0,610.0,540.0,560.0,560.0,27246200,Yahoo Finance via yfinance
 2025-04-08,UNIQ,560.0,560.0,490.0,520.0,520.0,34122400,Yahoo Finance via yfinance
 2025-04-09,UNIQ,520.0,540.0,470.0,470.0,470.0,6690000,Yahoo Finance via yfinance
@@ -362232,7 +362235,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,UNIQ,173.0,183.0,164.0,181.0,181.0,27214400,Yahoo Finance via yfinance
 2026-12-17,UNIQ,181.0,185.0,179.0,180.0,180.0,25103300,Yahoo Finance via yfinance
 2026-12-18,UNIQ,180.0,185.0,178.0,179.0,179.0,16982900,Yahoo Finance via yfinance
-2026-12-21,UNIQ,179.0,186.0,177.0,,,16353100,Yahoo Finance via yfinance
+2026-12-21,UNIQ,179.0,186.0,177.0,181.0,181.0,16353100,Yahoo Finance via yfinance
 2026-07-17,UNIT,316.0,316.0,316.0,316.0,316.0,0,Yahoo Finance via yfinance
 2025-03-27,UNSP,95.0,95.0,95.0,95.0,95.0,549000,Yahoo Finance via yfinance
 2025-04-08,UNSP,95.0,95.0,95.0,95.0,95.0,0,Yahoo Finance via yfinance
@@ -362652,7 +362655,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,UNSP,206.0,216.0,198.0,214.0,214.0,2902700,Yahoo Finance via yfinance
 2026-12-17,UNSP,214.0,214.0,208.0,212.0,212.0,2587200,Yahoo Finance via yfinance
 2026-12-18,UNSP,210.0,218.0,210.0,216.0,216.0,4647500,Yahoo Finance via yfinance
-2026-12-21,UNSP,216.0,222.0,210.0,,,3161900,Yahoo Finance via yfinance
+2026-12-21,UNSP,216.0,222.0,210.0,214.0,214.0,3161900,Yahoo Finance via yfinance
 2025-03-27,UNTD,73.0,75.0,73.0,74.0,70.0215072631836,7498900,Yahoo Finance via yfinance
 2025-04-08,UNTD,64.0,74.0,63.0,71.0,67.18279266357422,9828000,Yahoo Finance via yfinance
 2025-04-09,UNTD,71.0,71.0,69.0,70.0,66.23655700683594,7655700,Yahoo Finance via yfinance
@@ -363069,7 +363072,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,UNTD,56.0,57.0,55.0,56.0,56.0,20867100,Yahoo Finance via yfinance
 2026-12-17,UNTD,56.0,57.0,54.0,55.0,55.0,20997600,Yahoo Finance via yfinance
 2026-12-18,UNTD,55.0,58.0,55.0,56.0,56.0,20259000,Yahoo Finance via yfinance
-2026-12-21,UNTD,56.0,59.0,56.0,,,14121100,Yahoo Finance via yfinance
+2026-12-21,UNTD,56.0,59.0,56.0,57.0,57.0,14121100,Yahoo Finance via yfinance
 2025-03-27,UNTR,23475.0,23725.0,23025.0,23550.0,20793.423828125,2953300,Yahoo Finance via yfinance
 2025-04-08,UNTR,21000.0,21000.0,20025.0,20100.0,17747.25390625,14254900,Yahoo Finance via yfinance
 2025-04-09,UNTR,20175.0,21100.0,20175.0,20550.0,18144.580078125,6180300,Yahoo Finance via yfinance
@@ -363487,7 +363490,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,UNTR,25500.0,25500.0,24500.0,24825.0,24825.0,1967300,Yahoo Finance via yfinance
 2026-12-17,UNTR,24825.0,24875.0,24475.0,24850.0,24850.0,1589700,Yahoo Finance via yfinance
 2026-12-18,UNTR,24825.0,24900.0,24275.0,24275.0,24275.0,5624800,Yahoo Finance via yfinance
-2026-12-21,UNTR,24500.0,25550.0,24275.0,,,3086500,Yahoo Finance via yfinance
+2026-12-21,UNTR,24500.0,25550.0,24275.0,25550.0,25550.0,3086500,Yahoo Finance via yfinance
 2025-03-27,UNVR,1240.0,1285.0,1225.0,1265.0,1105.0782470703125,24029300,Yahoo Finance via yfinance
 2025-04-08,UNVR,1150.0,1180.0,1125.0,1180.0,1030.8240966796875,43015400,Yahoo Finance via yfinance
 2025-04-09,UNVR,1165.0,1220.0,1135.0,1155.0,1008.9844970703124,37069200,Yahoo Finance via yfinance
@@ -363905,7 +363908,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,UNVR,1450.0,1465.0,1430.0,1455.0,1455.0,8146100,Yahoo Finance via yfinance
 2026-12-17,UNVR,1455.0,1490.0,1450.0,1465.0,1465.0,12109100,Yahoo Finance via yfinance
 2026-12-18,UNVR,1465.0,1470.0,1415.0,1415.0,1415.0,21769100,Yahoo Finance via yfinance
-2026-12-21,UNVR,1415.0,1430.0,1405.0,,,4902700,Yahoo Finance via yfinance
+2026-12-21,UNVR,1415.0,1430.0,1405.0,1410.0,1410.0,4902700,Yahoo Finance via yfinance
 2025-03-27,URBN,100.0,105.0,99.0,104.0,104.0,29300,Yahoo Finance via yfinance
 2025-04-08,URBN,100.0,120.0,95.0,103.0,103.0,138800,Yahoo Finance via yfinance
 2025-04-09,URBN,103.0,103.0,95.0,95.0,95.0,73400,Yahoo Finance via yfinance
@@ -364322,7 +364325,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,URBN,198.0,206.0,197.0,197.0,197.0,150500,Yahoo Finance via yfinance
 2026-12-17,URBN,200.0,220.0,188.0,202.0,202.0,294900,Yahoo Finance via yfinance
 2026-12-18,URBN,206.0,206.0,193.0,197.0,197.0,162800,Yahoo Finance via yfinance
-2026-12-21,URBN,191.0,210.0,190.0,,,247400,Yahoo Finance via yfinance
+2026-12-21,URBN,191.0,210.0,190.0,192.0,192.0,247400,Yahoo Finance via yfinance
 2025-03-27,UVCR,75.0,76.0,72.0,73.0,72.83849334716797,4586400,Yahoo Finance via yfinance
 2025-04-08,UVCR,67.0,70.0,63.0,63.0,62.860618591308594,13902300,Yahoo Finance via yfinance
 2025-04-09,UVCR,60.0,65.0,60.0,62.0,61.862831115722656,2222100,Yahoo Finance via yfinance
@@ -364739,7 +364742,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,UVCR,122.0,122.0,116.0,119.0,119.0,20575100,Yahoo Finance via yfinance
 2026-12-17,UVCR,121.0,122.0,111.0,111.0,111.0,41518500,Yahoo Finance via yfinance
 2026-12-18,UVCR,111.0,116.0,110.0,116.0,116.0,30703100,Yahoo Finance via yfinance
-2026-12-21,UVCR,116.0,116.0,111.0,,,71099500,Yahoo Finance via yfinance
+2026-12-21,UVCR,116.0,116.0,111.0,114.0,114.0,71099500,Yahoo Finance via yfinance
 2025-03-27,VAST,111.0,114.0,109.0,112.0,112.0,1654800,Yahoo Finance via yfinance
 2025-04-08,VAST,108.0,109.0,96.0,102.0,102.0,3607900,Yahoo Finance via yfinance
 2025-04-09,VAST,100.0,107.0,99.0,106.0,106.0,860000,Yahoo Finance via yfinance
@@ -365156,7 +365159,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,VAST,94.0,94.0,81.0,83.0,83.0,64900,Yahoo Finance via yfinance
 2026-12-17,VAST,82.0,82.0,80.0,82.0,82.0,122800,Yahoo Finance via yfinance
 2026-12-18,VAST,80.0,83.0,77.0,77.0,77.0,600400,Yahoo Finance via yfinance
-2026-12-21,VAST,77.0,99.0,76.0,,,21632800,Yahoo Finance via yfinance
+2026-12-21,VAST,77.0,99.0,76.0,81.0,81.0,21632800,Yahoo Finance via yfinance
 2025-03-27,VERN,91.0,93.0,90.0,90.0,90.0,455400,Yahoo Finance via yfinance
 2025-04-08,VERN,85.0,86.0,77.0,84.0,84.0,2020400,Yahoo Finance via yfinance
 2025-04-09,VERN,82.0,102.0,79.0,83.0,83.0,5477400,Yahoo Finance via yfinance
@@ -365573,7 +365576,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,VERN,114.0,117.0,110.0,113.0,113.0,5539900,Yahoo Finance via yfinance
 2026-12-17,VERN,113.0,117.0,111.0,117.0,117.0,163900,Yahoo Finance via yfinance
 2026-12-18,VERN,117.0,117.0,111.0,115.0,115.0,681700,Yahoo Finance via yfinance
-2026-12-21,VERN,115.0,115.0,109.0,,,5783100,Yahoo Finance via yfinance
+2026-12-21,VERN,115.0,115.0,109.0,115.0,115.0,5783100,Yahoo Finance via yfinance
 2025-03-27,VICI,640.0,660.0,630.0,660.0,642.9239501953125,412700,Yahoo Finance via yfinance
 2025-04-08,VICI,660.0,660.0,600.0,625.0,608.8295288085938,120200,Yahoo Finance via yfinance
 2025-04-09,VICI,615.0,630.0,605.0,625.0,608.8295288085938,218200,Yahoo Finance via yfinance
@@ -365990,7 +365993,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,VICI,850.0,850.0,810.0,850.0,850.0,412600,Yahoo Finance via yfinance
 2026-12-17,VICI,850.0,855.0,835.0,835.0,835.0,307200,Yahoo Finance via yfinance
 2026-12-18,VICI,830.0,935.0,830.0,930.0,930.0,1988600,Yahoo Finance via yfinance
-2026-12-21,VICI,930.0,980.0,890.0,,,1333300,Yahoo Finance via yfinance
+2026-12-21,VICI,930.0,980.0,890.0,980.0,980.0,1333300,Yahoo Finance via yfinance
 2025-03-27,VICO,182.0,183.0,175.0,176.0,176.0,13400,Yahoo Finance via yfinance
 2025-04-08,VICO,173.0,183.0,165.0,178.0,178.0,558300,Yahoo Finance via yfinance
 2025-04-09,VICO,176.0,176.0,157.0,163.0,163.0,557200,Yahoo Finance via yfinance
@@ -366407,7 +366410,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,VICO,122.0,138.0,120.0,120.0,120.0,1700200,Yahoo Finance via yfinance
 2026-12-17,VICO,120.0,125.0,113.0,118.0,118.0,341100,Yahoo Finance via yfinance
 2026-12-18,VICO,118.0,124.0,114.0,121.0,121.0,667300,Yahoo Finance via yfinance
-2026-12-21,VICO,121.0,125.0,117.0,,,605700,Yahoo Finance via yfinance
+2026-12-21,VICO,121.0,125.0,117.0,117.0,117.0,605700,Yahoo Finance via yfinance
 2025-03-27,VINS,100.0,103.0,100.0,103.0,103.0,111800,Yahoo Finance via yfinance
 2025-04-08,VINS,100.0,102.0,99.0,101.0,101.0,24300,Yahoo Finance via yfinance
 2025-04-09,VINS,101.0,101.0,100.0,101.0,101.0,23100,Yahoo Finance via yfinance
@@ -366824,7 +366827,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,VINS,110.0,115.0,103.0,104.0,104.0,672700,Yahoo Finance via yfinance
 2026-12-17,VINS,106.0,115.0,104.0,109.0,109.0,818800,Yahoo Finance via yfinance
 2026-12-18,VINS,112.0,119.0,106.0,108.0,108.0,1036800,Yahoo Finance via yfinance
-2026-12-21,VINS,108.0,111.0,103.0,,,85800,Yahoo Finance via yfinance
+2026-12-21,VINS,108.0,111.0,103.0,105.0,105.0,85800,Yahoo Finance via yfinance
 2025-03-27,VISI,178.0,184.0,178.0,183.0,181.8116912841797,2525200,Yahoo Finance via yfinance
 2025-04-08,VISI,175.0,175.0,156.0,165.0,163.92857360839844,1591300,Yahoo Finance via yfinance
 2025-04-09,VISI,166.0,175.0,165.0,172.0,170.88311767578125,530400,Yahoo Finance via yfinance
@@ -367241,7 +367244,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,VISI,456.0,456.0,426.0,426.0,426.0,52400,Yahoo Finance via yfinance
 2026-12-17,VISI,400.0,430.0,398.0,398.0,398.0,78800,Yahoo Finance via yfinance
 2026-12-18,VISI,398.0,430.0,398.0,406.0,406.0,126100,Yahoo Finance via yfinance
-2026-12-21,VISI,406.0,428.0,402.0,,,31500,Yahoo Finance via yfinance
+2026-12-21,VISI,406.0,428.0,402.0,408.0,408.0,31500,Yahoo Finance via yfinance
 2025-03-27,VIVA,13.0,13.0,12.0,13.0,13.0,6088000,Yahoo Finance via yfinance
 2025-04-08,VIVA,12.0,13.0,12.0,13.0,13.0,5704300,Yahoo Finance via yfinance
 2025-04-09,VIVA,13.0,13.0,12.0,13.0,13.0,3485400,Yahoo Finance via yfinance
@@ -367658,7 +367661,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,VIVA,24.0,26.0,24.0,25.0,25.0,12879500,Yahoo Finance via yfinance
 2026-12-17,VIVA,24.0,26.0,24.0,25.0,25.0,38393300,Yahoo Finance via yfinance
 2026-12-18,VIVA,25.0,26.0,25.0,25.0,25.0,14941300,Yahoo Finance via yfinance
-2026-12-21,VIVA,25.0,25.0,24.0,,,13103800,Yahoo Finance via yfinance
+2026-12-21,VIVA,25.0,25.0,24.0,24.0,24.0,13103800,Yahoo Finance via yfinance
 2025-03-27,VKTR,86.0,86.0,80.0,81.0,81.0,19805100,Yahoo Finance via yfinance
 2025-04-08,VKTR,74.0,75.0,69.0,69.0,69.0,7654900,Yahoo Finance via yfinance
 2025-04-09,VKTR,66.0,66.0,60.0,62.0,62.0,8878400,Yahoo Finance via yfinance
@@ -368075,7 +368078,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,VKTR,238.0,240.0,228.0,228.0,228.0,105069700,Yahoo Finance via yfinance
 2026-12-17,VKTR,228.0,242.0,220.0,232.0,232.0,246904900,Yahoo Finance via yfinance
 2026-12-18,VKTR,236.0,276.0,216.0,216.0,216.0,857198500,Yahoo Finance via yfinance
-2026-12-21,VKTR,220.0,232.0,218.0,,,186229100,Yahoo Finance via yfinance
+2026-12-21,VKTR,220.0,232.0,218.0,226.0,226.0,186229100,Yahoo Finance via yfinance
 2025-03-27,VOKS,204.0,208.0,190.0,202.0,202.0,42900,Yahoo Finance via yfinance
 2025-04-08,VOKS,188.0,197.0,188.0,191.0,191.0,35400,Yahoo Finance via yfinance
 2025-04-09,VOKS,191.0,199.0,190.0,196.0,196.0,42200,Yahoo Finance via yfinance
@@ -368493,6 +368496,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,VOKS,675.0,675.0,675.0,675.0,675.0,0,Yahoo Finance via yfinance
 2026-12-17,VOKS,675.0,675.0,675.0,675.0,675.0,0,Yahoo Finance via yfinance
 2026-12-18,VOKS,675.0,675.0,675.0,675.0,675.0,0,Yahoo Finance via yfinance
+2026-12-21,VOKS,675.0,675.0,675.0,675.0,675.0,0,Yahoo Finance via yfinance
 2025-03-27,VRNA,80.0,81.0,76.0,81.0,81.0,71200,Yahoo Finance via yfinance
 2025-04-08,VRNA,76.0,79.0,69.0,78.0,78.0,118800,Yahoo Finance via yfinance
 2025-04-09,VRNA,72.0,77.0,72.0,77.0,77.0,600,Yahoo Finance via yfinance
@@ -368909,7 +368913,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,VRNA,64.0,65.0,63.0,65.0,65.0,467900,Yahoo Finance via yfinance
 2026-12-17,VRNA,65.0,65.0,63.0,64.0,64.0,55000,Yahoo Finance via yfinance
 2026-12-18,VRNA,64.0,66.0,63.0,66.0,66.0,767100,Yahoo Finance via yfinance
-2026-12-21,VRNA,66.0,68.0,64.0,,,115400,Yahoo Finance via yfinance
+2026-12-21,VRNA,66.0,68.0,64.0,68.0,68.0,115400,Yahoo Finance via yfinance
 2025-03-27,VTNY,167.0,174.0,165.0,168.0,168.0,9443800,Yahoo Finance via yfinance
 2025-04-08,VTNY,160.0,160.0,143.0,149.0,149.0,3102600,Yahoo Finance via yfinance
 2025-04-09,VTNY,149.0,152.0,142.0,149.0,149.0,6844400,Yahoo Finance via yfinance
@@ -369326,7 +369330,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,VTNY,30.0,30.0,28.0,29.0,29.0,15498100,Yahoo Finance via yfinance
 2026-12-17,VTNY,29.0,30.0,28.0,28.0,28.0,17316600,Yahoo Finance via yfinance
 2026-12-18,VTNY,28.0,31.0,28.0,30.0,30.0,24679300,Yahoo Finance via yfinance
-2026-12-21,VTNY,30.0,32.0,30.0,,,20899600,Yahoo Finance via yfinance
+2026-12-21,VTNY,30.0,32.0,30.0,30.0,30.0,20899600,Yahoo Finance via yfinance
 2025-03-27,WAPO,120.0,124.0,118.0,120.0,120.0,4542100,Yahoo Finance via yfinance
 2025-04-08,WAPO,114.0,118.0,110.0,114.0,114.0,661600,Yahoo Finance via yfinance
 2025-04-09,WAPO,114.0,117.0,101.0,103.0,103.0,1503900,Yahoo Finance via yfinance
@@ -369744,7 +369748,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WAPO,156.0,157.0,145.0,146.0,146.0,116000,Yahoo Finance via yfinance
 2026-12-17,WAPO,146.0,146.0,136.0,138.0,138.0,458200,Yahoo Finance via yfinance
 2026-12-18,WAPO,141.0,148.0,130.0,138.0,138.0,203600,Yahoo Finance via yfinance
-2026-12-21,WAPO,138.0,141.0,132.0,,,63500,Yahoo Finance via yfinance
+2026-12-21,WAPO,138.0,141.0,132.0,138.0,138.0,63500,Yahoo Finance via yfinance
 2026-04-10,WBSA,226.0,226.0,226.0,226.0,226.0,2048100,Yahoo Finance via yfinance
 2026-04-13,WBSA,282.0,282.0,282.0,282.0,282.0,1586300,Yahoo Finance via yfinance
 2026-04-14,WBSA,352.0,352.0,352.0,352.0,352.0,1840000,Yahoo Finance via yfinance
@@ -369922,7 +369926,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WBSA,430.0,430.0,408.0,430.0,430.0,607700,Yahoo Finance via yfinance
 2026-12-17,WBSA,428.0,440.0,416.0,432.0,432.0,592400,Yahoo Finance via yfinance
 2026-12-18,WBSA,432.0,450.0,426.0,448.0,448.0,1299400,Yahoo Finance via yfinance
-2026-12-21,WBSA,448.0,450.0,442.0,,,637200,Yahoo Finance via yfinance
+2026-12-21,WBSA,448.0,450.0,442.0,444.0,444.0,637200,Yahoo Finance via yfinance
 2025-03-27,WEGE,66.0,71.0,56.0,56.0,55.34819793701172,92889800,Yahoo Finance via yfinance
 2025-04-08,WEGE,54.0,54.0,50.0,52.0,51.394752502441406,22076500,Yahoo Finance via yfinance
 2025-04-09,WEGE,52.0,55.0,51.0,52.0,51.394752502441406,15270200,Yahoo Finance via yfinance
@@ -370339,7 +370343,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WEGE,28.0,28.0,27.0,27.0,27.0,778600,Yahoo Finance via yfinance
 2026-12-17,WEGE,27.0,28.0,26.0,27.0,27.0,1791300,Yahoo Finance via yfinance
 2026-12-18,WEGE,27.0,27.0,26.0,27.0,27.0,4632800,Yahoo Finance via yfinance
-2026-12-21,WEGE,27.0,27.0,26.0,,,3088900,Yahoo Finance via yfinance
+2026-12-21,WEGE,27.0,27.0,26.0,27.0,27.0,3088900,Yahoo Finance via yfinance
 2025-03-27,WEHA,98.0,100.0,97.0,97.0,86.92208099365234,1068200,Yahoo Finance via yfinance
 2025-04-08,WEHA,96.0,96.0,86.0,89.0,79.75325012207031,2638200,Yahoo Finance via yfinance
 2025-04-09,WEHA,89.0,89.0,87.0,87.0,77.9610366821289,2882900,Yahoo Finance via yfinance
@@ -370756,7 +370760,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WEHA,90.0,90.0,87.0,89.0,89.0,491000,Yahoo Finance via yfinance
 2026-12-17,WEHA,89.0,93.0,87.0,90.0,90.0,1475300,Yahoo Finance via yfinance
 2026-12-18,WEHA,89.0,90.0,88.0,89.0,89.0,268600,Yahoo Finance via yfinance
-2026-12-21,WEHA,89.0,89.0,88.0,,,288900,Yahoo Finance via yfinance
+2026-12-21,WEHA,89.0,89.0,88.0,89.0,89.0,288900,Yahoo Finance via yfinance
 2025-03-27,WGSH,99.5,109.0,97.5,100.0,99.39393615722656,2730800,Yahoo Finance via yfinance
 2025-04-08,WGSH,100.0,100.0,90.0,90.0,89.45454406738281,440800,Yahoo Finance via yfinance
 2025-04-09,WGSH,91.0,99.0,81.0,98.5,97.9030303955078,3565800,Yahoo Finance via yfinance
@@ -371173,7 +371177,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WGSH,98.0,107.0,98.0,100.0,100.0,3219100,Yahoo Finance via yfinance
 2026-12-17,WGSH,105.0,106.0,99.0,100.0,100.0,735400,Yahoo Finance via yfinance
 2026-12-18,WGSH,100.0,110.0,99.0,110.0,110.0,1067500,Yahoo Finance via yfinance
-2026-12-21,WGSH,110.0,117.0,102.0,,,428100,Yahoo Finance via yfinance
+2026-12-21,WGSH,110.0,117.0,102.0,105.0,105.0,428100,Yahoo Finance via yfinance
 2025-03-27,WICO,123.0,123.0,123.0,123.0,123.0,0,Yahoo Finance via yfinance
 2025-04-08,WICO,123.0,123.0,123.0,123.0,123.0,0,Yahoo Finance via yfinance
 2025-04-09,WICO,123.0,123.0,123.0,123.0,123.0,0,Yahoo Finance via yfinance
@@ -371595,6 +371599,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WICO,123.0,123.0,123.0,123.0,123.0,0,Yahoo Finance via yfinance
 2026-12-17,WICO,123.0,123.0,123.0,123.0,123.0,0,Yahoo Finance via yfinance
 2026-12-18,WICO,123.0,123.0,123.0,123.0,123.0,0,Yahoo Finance via yfinance
+2026-12-21,WICO,123.0,123.0,123.0,123.0,123.0,0,Yahoo Finance via yfinance
 2025-03-27,WIDI,14.0,15.0,14.0,14.0,14.0,974500,Yahoo Finance via yfinance
 2025-04-08,WIDI,14.0,15.0,13.0,13.0,13.0,5082300,Yahoo Finance via yfinance
 2025-04-09,WIDI,14.0,14.0,13.0,14.0,14.0,3326200,Yahoo Finance via yfinance
@@ -372011,6 +372016,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WIDI,55.0,55.0,55.0,55.0,55.0,0,Yahoo Finance via yfinance
 2026-12-17,WIDI,55.0,55.0,55.0,55.0,55.0,0,Yahoo Finance via yfinance
 2026-12-18,WIDI,55.0,55.0,55.0,55.0,55.0,0,Yahoo Finance via yfinance
+2026-12-21,WIDI,55.0,55.0,55.0,55.0,55.0,0,Yahoo Finance via yfinance
 2025-03-27,WIFI,1795.0,1840.0,1740.0,1800.0,1796.0762939453125,29963600,Yahoo Finance via yfinance
 2025-04-08,WIFI,1540.0,1685.0,1540.0,1590.0,1586.5340576171875,61032600,Yahoo Finance via yfinance
 2025-04-09,WIFI,1610.0,1775.0,1570.0,1585.0,1581.5447998046875,85811500,Yahoo Finance via yfinance
@@ -372427,7 +372433,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WIFI,705.0,720.0,685.0,710.0,710.0,39702200,Yahoo Finance via yfinance
 2026-12-17,WIFI,720.0,725.0,685.0,705.0,705.0,43256900,Yahoo Finance via yfinance
 2026-12-18,WIFI,705.0,740.0,705.0,710.0,710.0,31955800,Yahoo Finance via yfinance
-2026-12-21,WIFI,720.0,760.0,710.0,,,33073300,Yahoo Finance via yfinance
+2026-12-21,WIFI,720.0,760.0,710.0,755.0,755.0,33073300,Yahoo Finance via yfinance
 2025-03-27,WIIM,640.0,700.0,635.0,650.0,563.124267578125,3195800,Yahoo Finance via yfinance
 2025-04-08,WIIM,610.0,640.0,595.0,615.0,532.8021850585938,2360100,Yahoo Finance via yfinance
 2025-04-09,WIIM,620.0,665.0,620.0,650.0,563.124267578125,1670500,Yahoo Finance via yfinance
@@ -372844,7 +372850,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WIIM,1570.0,1585.0,1540.0,1555.0,1555.0,431600,Yahoo Finance via yfinance
 2026-12-17,WIIM,1560.0,1560.0,1525.0,1525.0,1525.0,376600,Yahoo Finance via yfinance
 2026-12-18,WIIM,1525.0,1570.0,1525.0,1570.0,1570.0,1108500,Yahoo Finance via yfinance
-2026-12-21,WIIM,1575.0,1595.0,1550.0,,,647400,Yahoo Finance via yfinance
+2026-12-21,WIIM,1575.0,1595.0,1550.0,1560.0,1560.0,647400,Yahoo Finance via yfinance
 2025-03-27,WIKA,204.0,204.0,204.0,204.0,204.0,0,Yahoo Finance via yfinance
 2025-04-08,WIKA,204.0,204.0,204.0,204.0,204.0,0,Yahoo Finance via yfinance
 2025-04-09,WIKA,204.0,204.0,204.0,204.0,204.0,0,Yahoo Finance via yfinance
@@ -373266,6 +373272,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WIKA,204.0,204.0,204.0,204.0,204.0,0,Yahoo Finance via yfinance
 2026-12-17,WIKA,204.0,204.0,204.0,204.0,204.0,0,Yahoo Finance via yfinance
 2026-12-18,WIKA,204.0,204.0,204.0,204.0,204.0,0,Yahoo Finance via yfinance
+2026-12-21,WIKA,204.0,204.0,204.0,204.0,204.0,0,Yahoo Finance via yfinance
 2025-03-27,WINE,212.0,252.0,208.0,236.0,227.19825744628903,6335700,Yahoo Finance via yfinance
 2025-04-08,WINE,232.0,234.0,212.0,226.0,217.5711975097656,866300,Yahoo Finance via yfinance
 2025-04-09,WINE,220.0,236.0,210.0,222.0,213.72039794921875,507400,Yahoo Finance via yfinance
@@ -373682,7 +373689,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WINE,101.0,103.0,96.0,98.0,98.0,290700,Yahoo Finance via yfinance
 2026-12-17,WINE,98.0,103.0,92.0,96.0,96.0,789600,Yahoo Finance via yfinance
 2026-12-18,WINE,96.0,98.0,93.0,93.0,93.0,599800,Yahoo Finance via yfinance
-2026-12-21,WINE,97.0,97.0,92.0,,,2198300,Yahoo Finance via yfinance
+2026-12-21,WINE,97.0,97.0,87.0,87.0,87.0,2198300,Yahoo Finance via yfinance
 2025-03-27,WINR,22.0,22.0,22.0,22.0,22.0,385500,Yahoo Finance via yfinance
 2025-04-08,WINR,22.0,22.0,20.0,20.0,20.0,1639700,Yahoo Finance via yfinance
 2025-04-09,WINR,20.0,20.0,19.0,20.0,20.0,630400,Yahoo Finance via yfinance
@@ -374099,7 +374106,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WINR,12.0,12.0,11.0,11.0,11.0,48651900,Yahoo Finance via yfinance
 2026-12-17,WINR,12.0,13.0,11.0,12.0,12.0,72552100,Yahoo Finance via yfinance
 2026-12-18,WINR,12.0,13.0,12.0,12.0,12.0,11068100,Yahoo Finance via yfinance
-2026-12-21,WINR,12.0,13.0,11.0,,,66056100,Yahoo Finance via yfinance
+2026-12-21,WINR,12.0,13.0,11.0,12.0,12.0,66056100,Yahoo Finance via yfinance
 2025-03-27,WINS,345.5165405273437,357.0981140136719,345.5165405273437,351.3073425292969,344.28033447265625,3310434,Yahoo Finance via yfinance
 2025-04-08,WINS,328.1441955566406,341.6560363769531,314.63238525390625,326.2139587402344,319.6889038085937,9825826,Yahoo Finance via yfinance
 2025-04-09,WINS,328.1441955566406,345.5165405273437,328.1441955566406,335.865234375,329.1471252441406,5897858,Yahoo Finance via yfinance
@@ -374517,7 +374524,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WINS,505.0,510.0,496.0,500.0,500.0,1392100,Yahoo Finance via yfinance
 2026-12-17,WINS,505.0,505.0,490.0,492.0,492.0,1452000,Yahoo Finance via yfinance
 2026-12-18,WINS,492.0,505.0,492.0,500.0,500.0,2887200,Yahoo Finance via yfinance
-2026-12-21,WINS,500.0,505.0,494.0,,,2271000,Yahoo Finance via yfinance
+2026-12-21,WINS,500.0,505.0,494.0,505.0,505.0,2271000,Yahoo Finance via yfinance
 2025-03-27,WIRG,85.0,86.0,82.0,85.0,85.0,101610300,Yahoo Finance via yfinance
 2025-04-08,WIRG,77.0,77.0,73.0,75.0,75.0,158427400,Yahoo Finance via yfinance
 2025-04-09,WIRG,73.0,78.0,70.0,73.0,73.0,114934500,Yahoo Finance via yfinance
@@ -374934,7 +374941,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WIRG,35.0,35.0,33.0,34.0,34.0,18042000,Yahoo Finance via yfinance
 2026-12-17,WIRG,33.0,34.0,33.0,33.0,33.0,11066300,Yahoo Finance via yfinance
 2026-12-18,WIRG,33.0,35.0,33.0,34.0,34.0,12156500,Yahoo Finance via yfinance
-2026-12-21,WIRG,34.0,34.0,33.0,,,7311300,Yahoo Finance via yfinance
+2026-12-21,WIRG,34.0,34.0,33.0,33.0,33.0,7311300,Yahoo Finance via yfinance
 2025-03-27,WMPP,12.0,12.0,12.0,12.0,12.0,0,Yahoo Finance via yfinance
 2025-04-08,WMPP,12.0,12.0,12.0,12.0,12.0,0,Yahoo Finance via yfinance
 2025-04-09,WMPP,12.0,12.0,12.0,12.0,12.0,0,Yahoo Finance via yfinance
@@ -375351,7 +375358,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WMPP,16.0,18.0,16.0,17.0,17.0,58557200,Yahoo Finance via yfinance
 2026-12-17,WMPP,17.0,17.0,16.0,17.0,17.0,26099600,Yahoo Finance via yfinance
 2026-12-18,WMPP,17.0,18.0,17.0,17.0,17.0,14190400,Yahoo Finance via yfinance
-2026-12-21,WMPP,17.0,17.0,16.0,,,145442800,Yahoo Finance via yfinance
+2026-12-21,WMPP,17.0,17.0,16.0,16.0,16.0,145442800,Yahoo Finance via yfinance
 2025-03-27,WMUU,8.0,8.0,8.0,8.0,8.0,0,Yahoo Finance via yfinance
 2025-04-08,WMUU,8.0,8.0,8.0,8.0,8.0,0,Yahoo Finance via yfinance
 2025-04-09,WMUU,8.0,8.0,8.0,8.0,8.0,0,Yahoo Finance via yfinance
@@ -375768,7 +375775,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WMUU,42.0,42.0,39.0,39.0,39.0,53269200,Yahoo Finance via yfinance
 2026-12-17,WMUU,37.0,39.0,37.0,37.0,37.0,86133800,Yahoo Finance via yfinance
 2026-12-18,WMUU,37.0,39.0,35.0,35.0,35.0,143951200,Yahoo Finance via yfinance
-2026-12-21,WMUU,34.0,35.0,33.0,,,174738500,Yahoo Finance via yfinance
+2026-12-21,WMUU,34.0,35.0,33.0,33.0,33.0,174738500,Yahoo Finance via yfinance
 2025-03-27,WOMF,364.0,366.0,358.0,364.0,327.66912841796875,31400,Yahoo Finance via yfinance
 2025-04-08,WOMF,348.0,352.0,342.0,350.0,315.0664978027344,259900,Yahoo Finance via yfinance
 2025-04-09,WOMF,348.0,360.0,348.0,358.0,322.2680053710937,149600,Yahoo Finance via yfinance
@@ -376185,7 +376192,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WOMF,264.0,270.0,264.0,270.0,270.0,22800,Yahoo Finance via yfinance
 2026-12-17,WOMF,268.0,270.0,268.0,270.0,270.0,53000,Yahoo Finance via yfinance
 2026-12-18,WOMF,272.0,272.0,266.0,272.0,272.0,65200,Yahoo Finance via yfinance
-2026-12-21,WOMF,272.0,296.0,266.0,,,178300,Yahoo Finance via yfinance
+2026-12-21,WOMF,272.0,296.0,266.0,270.0,270.0,178300,Yahoo Finance via yfinance
 2025-03-27,WOOD,322.0,326.0,300.0,316.0,316.0,7181700,Yahoo Finance via yfinance
 2025-04-08,WOOD,280.0,302.0,270.0,292.0,292.0,22234900,Yahoo Finance via yfinance
 2025-04-09,WOOD,292.0,306.0,284.0,288.0,288.0,5683700,Yahoo Finance via yfinance
@@ -376602,7 +376609,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WOOD,135.0,142.0,135.0,138.0,138.0,301000,Yahoo Finance via yfinance
 2026-12-17,WOOD,138.0,142.0,138.0,139.0,139.0,740700,Yahoo Finance via yfinance
 2026-12-18,WOOD,138.0,144.0,138.0,140.0,140.0,376900,Yahoo Finance via yfinance
-2026-12-21,WOOD,140.0,144.0,139.0,,,322600,Yahoo Finance via yfinance
+2026-12-21,WOOD,140.0,144.0,139.0,141.0,141.0,322600,Yahoo Finance via yfinance
 2025-03-27,WOWS,50.0,50.0,49.0,49.0,49.0,5546600,Yahoo Finance via yfinance
 2025-04-08,WOWS,49.0,49.0,49.0,49.0,49.0,1200100,Yahoo Finance via yfinance
 2025-04-09,WOWS,49.0,49.0,48.0,49.0,49.0,157000,Yahoo Finance via yfinance
@@ -377019,7 +377026,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WOWS,42.0,42.0,40.0,40.0,40.0,2779100,Yahoo Finance via yfinance
 2026-12-17,WOWS,40.0,40.0,38.0,38.0,38.0,2078300,Yahoo Finance via yfinance
 2026-12-18,WOWS,38.0,39.0,37.0,39.0,39.0,1888500,Yahoo Finance via yfinance
-2026-12-21,WOWS,39.0,39.0,38.0,,,462300,Yahoo Finance via yfinance
+2026-12-21,WOWS,39.0,39.0,38.0,38.0,38.0,462300,Yahoo Finance via yfinance
 2025-03-27,WSBP,14.0,14.0,14.0,14.0,14.0,6718400,Yahoo Finance via yfinance
 2025-04-08,WSBP,13.0,13.0,13.0,13.0,13.0,798700,Yahoo Finance via yfinance
 2025-04-09,WSBP,12.0,13.0,12.0,13.0,13.0,2487500,Yahoo Finance via yfinance
@@ -377438,6 +377445,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WSBP,14.0,14.0,14.0,14.0,14.0,0,Yahoo Finance via yfinance
 2026-12-17,WSBP,14.0,14.0,14.0,14.0,14.0,0,Yahoo Finance via yfinance
 2026-12-18,WSBP,14.0,14.0,14.0,14.0,14.0,0,Yahoo Finance via yfinance
+2026-12-21,WSBP,14.0,14.0,14.0,14.0,14.0,0,Yahoo Finance via yfinance
 2026-07-17,WSKT,202.0,202.0,202.0,202.0,202.0,0,Yahoo Finance via yfinance
 2025-03-27,WTON,87.0,94.0,76.0,76.0,74.92725372314453,78206100,Yahoo Finance via yfinance
 2025-04-08,WTON,71.0,71.0,65.0,67.0,66.05429077148438,13802700,Yahoo Finance via yfinance
@@ -377855,7 +377863,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,WTON,57.0,59.0,56.0,57.0,57.0,764300,Yahoo Finance via yfinance
 2026-12-17,WTON,58.0,59.0,57.0,58.0,58.0,1077400,Yahoo Finance via yfinance
 2026-12-18,WTON,58.0,59.0,57.0,58.0,58.0,338100,Yahoo Finance via yfinance
-2026-12-21,WTON,58.0,59.0,57.0,,,650100,Yahoo Finance via yfinance
+2026-12-21,WTON,58.0,59.0,57.0,59.0,59.0,650100,Yahoo Finance via yfinance
 2025-03-27,YELO,22.0,22.0,22.0,22.0,22.0,60200,Yahoo Finance via yfinance
 2025-04-08,YELO,21.0,21.0,20.0,20.0,20.0,1822300,Yahoo Finance via yfinance
 2025-04-09,YELO,20.0,20.0,20.0,20.0,20.0,345900,Yahoo Finance via yfinance
@@ -378272,7 +378280,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,YELO,48.0,48.0,45.0,46.0,46.0,4500700,Yahoo Finance via yfinance
 2026-12-17,YELO,46.0,46.0,43.0,43.0,43.0,7414200,Yahoo Finance via yfinance
 2026-12-18,YELO,41.0,44.0,41.0,42.0,42.0,5178800,Yahoo Finance via yfinance
-2026-12-21,YELO,44.0,46.0,43.0,,,6947600,Yahoo Finance via yfinance
+2026-12-21,YELO,44.0,46.0,43.0,43.0,43.0,6947600,Yahoo Finance via yfinance
 2025-03-27,YOII,94.0,95.0,92.0,94.0,94.0,2878300,Yahoo Finance via yfinance
 2025-04-08,YOII,92.0,92.0,83.0,86.0,86.0,1919600,Yahoo Finance via yfinance
 2025-04-09,YOII,85.0,90.0,83.0,86.0,86.0,4149400,Yahoo Finance via yfinance
@@ -378689,7 +378697,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,YOII,58.0,59.0,56.0,57.0,57.0,1965800,Yahoo Finance via yfinance
 2026-12-17,YOII,58.0,58.0,55.0,57.0,57.0,2211600,Yahoo Finance via yfinance
 2026-12-18,YOII,56.0,59.0,56.0,59.0,59.0,2043800,Yahoo Finance via yfinance
-2026-12-21,YOII,58.0,59.0,56.0,,,1733400,Yahoo Finance via yfinance
+2026-12-21,YOII,58.0,59.0,56.0,57.0,57.0,1733400,Yahoo Finance via yfinance
 2025-03-27,YPAS,316.0,316.0,316.0,316.0,316.0,0,Yahoo Finance via yfinance
 2025-04-08,YPAS,316.0,316.0,316.0,316.0,316.0,0,Yahoo Finance via yfinance
 2025-04-09,YPAS,316.0,316.0,316.0,316.0,316.0,0,Yahoo Finance via yfinance
@@ -379107,7 +379115,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,YPAS,575.0,710.0,560.0,560.0,560.0,765100,Yahoo Finance via yfinance
 2026-12-17,YPAS,530.0,565.0,525.0,530.0,530.0,73300,Yahoo Finance via yfinance
 2026-12-18,YPAS,530.0,540.0,496.0,496.0,496.0,43500,Yahoo Finance via yfinance
-2026-12-21,YPAS,515.0,515.0,462.0,,,61700,Yahoo Finance via yfinance
+2026-12-21,YPAS,515.0,515.0,462.0,462.0,462.0,61700,Yahoo Finance via yfinance
 2025-03-27,YULE,2700.0,2700.0,2700.0,2700.0,2683.952392578125,0,Yahoo Finance via yfinance
 2025-04-08,YULE,2700.0,2700.0,2700.0,2700.0,2683.952392578125,0,Yahoo Finance via yfinance
 2025-04-09,YULE,2700.0,2700.0,2700.0,2700.0,2683.952392578125,1900,Yahoo Finance via yfinance
@@ -379524,7 +379532,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,YULE,3700.0,3700.0,3530.0,3600.0,3600.0,37200,Yahoo Finance via yfinance
 2026-12-17,YULE,3600.0,3600.0,3600.0,3600.0,3600.0,200,Yahoo Finance via yfinance
 2026-12-18,YULE,3560.0,3600.0,3560.0,3600.0,3600.0,300,Yahoo Finance via yfinance
-2026-12-21,YULE,3700.0,3700.0,3540.0,,,47900,Yahoo Finance via yfinance
+2026-12-21,YULE,3700.0,3700.0,3540.0,3600.0,3600.0,47900,Yahoo Finance via yfinance
 2025-03-27,YUPI,2350.0,2390.0,2290.0,2390.0,2129.372314453125,5816200,Yahoo Finance via yfinance
 2025-04-08,YUPI,2270.0,2270.0,2050.0,2070.0,1844.2681884765625,1862800,Yahoo Finance via yfinance
 2025-04-09,YUPI,1995.0,1995.0,1760.0,1760.0,1568.0736083984375,1917100,Yahoo Finance via yfinance
@@ -379941,7 +379949,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,YUPI,1110.0,1280.0,1075.0,1105.0,1105.0,130400,Yahoo Finance via yfinance
 2026-12-17,YUPI,1105.0,1160.0,1105.0,1110.0,1110.0,21500,Yahoo Finance via yfinance
 2026-12-18,YUPI,1110.0,1135.0,1105.0,1105.0,1105.0,20000,Yahoo Finance via yfinance
-2026-12-21,YUPI,1105.0,1145.0,1100.0,,,31800,Yahoo Finance via yfinance
+2026-12-21,YUPI,1105.0,1145.0,1100.0,1115.0,1115.0,31800,Yahoo Finance via yfinance
 2025-03-27,ZATA,9.0,9.0,8.0,8.0,7.960000038146973,1479800,Yahoo Finance via yfinance
 2025-04-08,ZATA,8.0,8.0,7.0,7.0,6.965000152587891,17588500,Yahoo Finance via yfinance
 2025-04-09,ZATA,7.0,7.0,7.0,7.0,6.965000152587891,9883500,Yahoo Finance via yfinance
@@ -380358,7 +380366,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,ZATA,38.0,38.0,37.0,37.0,37.0,8312700,Yahoo Finance via yfinance
 2026-12-17,ZATA,38.0,38.0,37.0,37.0,37.0,7400100,Yahoo Finance via yfinance
 2026-12-18,ZATA,38.0,38.0,36.0,37.0,37.0,12586900,Yahoo Finance via yfinance
-2026-12-21,ZATA,37.0,37.0,35.0,,,26012900,Yahoo Finance via yfinance
+2026-12-21,ZATA,37.0,37.0,35.0,35.0,35.0,26012900,Yahoo Finance via yfinance
 2025-03-27,ZBRA,50.0,50.0,50.0,50.0,50.0,3400,Yahoo Finance via yfinance
 2025-04-08,ZBRA,50.0,50.0,50.0,50.0,50.0,6700,Yahoo Finance via yfinance
 2025-04-09,ZBRA,50.0,50.0,50.0,50.0,50.0,23600,Yahoo Finance via yfinance
@@ -380780,6 +380788,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,ZBRA,50.0,50.0,50.0,50.0,50.0,0,Yahoo Finance via yfinance
 2026-12-17,ZBRA,50.0,50.0,50.0,50.0,50.0,0,Yahoo Finance via yfinance
 2026-12-18,ZBRA,50.0,50.0,50.0,50.0,50.0,0,Yahoo Finance via yfinance
+2026-12-21,ZBRA,50.0,50.0,50.0,50.0,50.0,0,Yahoo Finance via yfinance
 2025-03-27,ZINC,14.0,14.0,13.0,14.0,14.0,2632700,Yahoo Finance via yfinance
 2025-04-08,ZINC,13.0,13.0,13.0,13.0,13.0,1540600,Yahoo Finance via yfinance
 2025-04-09,ZINC,12.0,12.0,12.0,12.0,12.0,9363100,Yahoo Finance via yfinance
@@ -381201,6 +381210,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,ZINC,30.0,30.0,30.0,30.0,30.0,0,Yahoo Finance via yfinance
 2026-12-17,ZINC,30.0,30.0,30.0,30.0,30.0,0,Yahoo Finance via yfinance
 2026-12-18,ZINC,30.0,30.0,30.0,30.0,30.0,0,Yahoo Finance via yfinance
+2026-12-21,ZINC,30.0,30.0,30.0,30.0,30.0,0,Yahoo Finance via yfinance
 2025-03-27,ZONE,800.0,800.0,800.0,800.0,772.5714111328125,200600,Yahoo Finance via yfinance
 2025-04-08,ZONE,800.0,800.0,790.0,795.0,767.7428588867188,33500,Yahoo Finance via yfinance
 2025-04-09,ZONE,790.0,800.0,785.0,795.0,767.7428588867188,123000,Yahoo Finance via yfinance
@@ -381617,7 +381627,7 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,ZONE,590.0,605.0,550.0,590.0,590.0,1000,Yahoo Finance via yfinance
 2026-12-17,ZONE,580.0,585.0,580.0,585.0,585.0,200,Yahoo Finance via yfinance
 2026-12-18,ZONE,600.0,600.0,550.0,595.0,595.0,16200,Yahoo Finance via yfinance
-2026-12-21,ZONE,560.0,590.0,560.0,,,700,Yahoo Finance via yfinance
+2026-12-21,ZONE,560.0,590.0,560.0,590.0,590.0,700,Yahoo Finance via yfinance
 2025-03-27,ZYRX,122.0,122.0,118.0,118.0,112.67706298828124,96600,Yahoo Finance via yfinance
 2025-04-08,ZYRX,117.0,117.0,101.0,112.0,106.94772338867188,261000,Yahoo Finance via yfinance
 2025-04-09,ZYRX,112.0,120.0,112.0,116.0,110.7672882080078,19700,Yahoo Finance via yfinance
@@ -382034,4 +382044,4 @@ Date,Ticker,Open,High,Low,Close,AdjClose,Volume,SourceType
 2026-12-16,ZYRX,101.0,104.0,99.0,102.0,102.0,1970600,Yahoo Finance via yfinance
 2026-12-17,ZYRX,102.0,104.0,100.0,103.0,103.0,159100,Yahoo Finance via yfinance
 2026-12-18,ZYRX,102.0,105.0,98.0,103.0,103.0,2031000,Yahoo Finance via yfinance
-2026-12-21,ZYRX,103.0,109.0,97.0,,,382200,Yahoo Finance via yfinance
+2026-12-21,ZYRX,103.0,109.0,97.0,104.0,104.0,382200,Yahoo Finance via yfinance
